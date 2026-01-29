@@ -1,0 +1,908 @@
+id,title
+1,Analisis Sentimen dan Deteksi Sikap Masyarakat Indonesia Terhadap Pembangunan Ibu Kota Nusantara pada X Menggunakan Model IndoBERT
+2,Analisis Sentimen Berbasis Aspek Terhadap Pembangunan Ibu Kota Nusantara Menggunakan Metode BiLSTM dan Pemodelan Topik BERTopic
+3,Analisis Sentimen Ulasan Pengguna Netflix di Indonesia pada Platform Google Playstore Menggunakan Metode IndoBERT dan BERTopic
+4,Analisis Formasi Optimal Sensor MPU6050 untuk Pemantauan Gerakan Otot pada Dumbbell Overhead Triceps Extension dengan Metode F-test
+5,Analisis Perbandingan Kinerja Antara Native Android Kotlin dengan Framework Flutter pada Aplikasi Informasi Rumah Sakit
+6,Analisis Kinerja Autentikasi Berbasis Behavioral Biometrics Menggunakan Algoritma Decision Tree dan Differential Privacy
+7,Klasifikasi Penyakit Alzheimer Berdasarkan Citra MRI Menggunakan ResNet50V2
+8,Klasifikasi Distraksi Pengemudi Menggunakan Feature Engineering Landmark Pose dan Extreme Gradient Boosting
+9,Perancangan User Experience Aplikasi Mobile Bumdes Barokah Mlirip Menggunakan Metode Human Centered Design
+10,Sistem Tanya Jawab Closed-Domain terhadap Dokumen Fatwa Menggunakan Retrieval Augmented Generation dan Large Language Model
+11,Prediksi Nefropati Menggunakan Algoritma Random Forest
+12,Pengembangan Perangkat Bergerak untuk Klasifikasi Tanaman Obat Menggunakan Kamera Berbasis Android
+13,Prediksi Afinitas Ikatan Antibodi-antigen Menggunakan Algoritma Vision Mamba dengan Memanfaatkan Normal Mode Correlation Maps
+14,Deteksi Tingkat Resiko Kanker Serviks pada Wanita Usia Subur dengan Metode Modified K-Nearest Neighbor
+15,Evaluasi dan Perbaikan Pengalaman Pengguna Website SMA Negeri 1 Kota Probolinggo Menggunakan Pendekatan Design Thinking: Sebuah Studi Empiris
+16,"Analisis Aksesibilitas Website Kabupaten Malang, Kota Malang, dan Kota Batu Berdasarkan Kriteria Web Content Accessibility Guidelines (WCAG)"
+17,Pengenalan Plat Nomor Kendaraan Indonesia Menggunakan Convolutional Neural Network dan BiLSTM
+18,Pengembangan Aplikasi Pencarian Kata dengan Algoritma Boyer Moore Menggunakan Basis Data Voice-to-Text
+19,Analisis Sentimen Terhadap Makanan Manis di Platform X Menggunakan TF-IDF dan Naive Bayes
+20,Penjadwalan Makan Otomatis untuk Ibu Hamil Menggunakan Algoritma Genetika pada Aplikasi Mobile Berbasis Jetpack Compose
+21,Sistem Monitoring Kondisi Emosi pada Sesi Konseling Menggunakan Face Recognition Berbasis Landmark dan Multi Layer Perceptron (MLP)
+22,Pengembangan Aplikasi Website Rekomendasi Anime Menggunakan Metode Content-Based Filtering
+23,Studi Empiris Penerapan Traditional Design pada Antarmuka Web Profil Perusahaan PT Benteng Celebes dengan Metode Eksperimen
+24,Sistem Deteksi Kelelahan Pengendara Berdasarkan Sinyal Electrocardiogram Menggunakan Algoritma Random Forest
+25,Perancangan Gim Edukasi Matematika Pecahan untuk Siswa Sekolah Dasar Menggunakan Paper Prototyping
+26,Implementasi Blockchain Menggunakan Algoritma ESCH SPARKLE
+27,Pengembangan Sistem Pemesanan Gedung dan Publikasi untuk Kegiatan Goes to Campus Berbasis Website
+28,Analisis Kinerja Federated Learning dalam Mendeteksi Kekambuhan Kanker Tiroid Terdiferensiasi
+29,Klasifikasi Citra Ultrasonografi Kanker Payudara Menggunakan Metode ResNet-50
+30,Integrasi Model LSTM Tertanam untuk Pendeteksian Kebocoran Ban Sepeda Motor Berbasis ESP32 dan Sensor MPU-6050
+31,Perancangan User Experience Aplikasi Self Education Program Osteoarthritis and Osteoporosis Menggunakan Metode Design Thinking
+32,Sistem Wearable untuk Deteksi Postur pada Latihan Upright Row Menggunakan Sensor IMU MPU6050 dan Algoritma Random Forest
+33,Pengembangan Sistem Informasi Web dengan Metode Waterfall untuk Meningkatkan Efisiensi Administrasi Paroki Katedral Tanjung Selor
+34,Penerapan Arsitektur Seq2Seq dan Bidirectional Long Short-Term Memory pada Sistem Tanya Jawab Fakultas Ilmu Komputer Universitas Brawijaya
+35,Implementasi Sistem Manajemen Basis Data Berbasis Web untuk Meningkatkan Efektivitas Kinerja Diskoperindag (Studi Kasus di Diskoperindag Kota Malang)
+36,Analisis Perbandingan Kinerja Framework React dan Svelte dalam Pengembangan Aplikasi Catatan Berbasis Web
+37,Klasifikasi Tingkat Obesitas Berdasarkan Pola Hidup dan Kebiasaan Konsumsi Makanan Menggunakan Metode K-Nearest Neighbor
+38,Penerapan Bidirectional Long Short-Term Memory dalam Sistem Tanya Jawab Fakultas Ilmu Komputer Universitas Brawijaya
+39,Perangkat Lunak Otomasi Simulasi Penerimaan Daya Dinamis Pada Wireless Power Transfer
+40,Deteksi Dengue Shock Syndrome Pada Pasien Demam Berdarah Menggunakan Algoritma Random Forest
+41,Perbandingan Teknik Validasi 80-20 Split Dan Walk Forward Dalam Prediksi Kasus Covid-19 Di Indonesia Menggunakan Model Arima
+42,Pengaruh Algoritma Konsensus Raft dan Smart-BFT dalam Teknologi Blockchain dengan Platform Hyperledger Fabric pada Lingkungan Multi-VM
+43,Kombinasi Hasil Inferensi Algoritma Yolov8 Dan Faster R-Cnn Dalam Inspeksi Kualitas Underbody Mobil (Studi Kasus Pada Perusahaan Otomotif Indonesia)
+44,Penerapan Modifikasi YOLOv5 Menggunakan Algortima CBAM untuk Mendeteksi Kebenaran Posisi Pemasangan Relay pada Kendaraan Toyota Fortuner (Studi Kasus : PT. Toyota Motor Manufacturing Indonesia)
+45,Pengembangan Internet of Things (IoT) dalam Perekaman Data Iklim Mikro dengan Platfrom Thingsboard
+46,Deteksi Mutasi Kanker Paru pada Citra CT-Scan Menggunakan Pre-Trained CNN-VGG19
+47,Sistem Kendali Smarthome Menggunakan Speech recognition Dengan Spectrogram dan Convolutional neural network Berbasis Mikrokontroler
+48,Purwarupa Sistem Manajemen Penyimpanan Pada Warehouse Management System (Wms) Berbasis Rfid Menggunakan Esp-Now
+49,Deteksi Bencana Banjir Berdasarkan Data Curah Hujan di Daerah Jakarta Menggunakan Logistic Regression Neural Network
+50,Sistem Pengumpulan Data Pelacakan Transportasi Umum Menggunakan Bluetooth Proximity Beacons
+51,Implementasi Metode Deep Learning Menggunakan Algoritma YOLOv5 dan DeepSORT untuk Menghitung Kendaraan pada CCTV dalam Kondisi Pencahayaan Rendah Studi Kasus di Lingkungan Universitas Brawijaya
+52,Smart Wearable untuk Klasifikasi Pose Latihan Squat Menggunakan Algoritme Random Forest Berbasis ESP32-S3
+53,Pengembangan Aplikasi Pembuatan Kartu Akses Untuk Masuk Wilayah Pt Petrokimia Gresik Berbasis Perangkat Bergerak
+54,Perancangan Pengalaman Pengguna Aplikasi Penagihan Iuran Oleh Kader Jaminan Kesehatan Nasional (JKN) Dengan Metode Human-Centered Design (Studi Kasus Badan Penyelenggara Jaminan Sosial (BPJS) Kesehatan Kantor Cabang Kota Malang)
+55,Perbandingan Kinerja Real-time Rendering Objek Tiga Dimensi Menggunakan OpenGL dan Unity3D
+56,Klasifikasi Penyakit Pada Tanaman Jagung Menggunakan Metode Convolutional Neural Network (CNN) Dengan Weighted Loss
+57,Pengaruh Penggunaan Cerita Linear dan Nonlinear pada Gim Edukasi terhadap Peningkatan Literasi Grafik
+58,Analisis Perbandingan Segmentasi Jaringan OpenFlow pada Layer 2 dengan Metode VLAN dan MAC
+59,Implementasi Algoritme PHOTON-Beetle Untuk Mengamankan Data Sensor Bebasis Wireless Sensor Network Dengan Modul nRF24L01
+60,Pengembangan Sistem Informasi Kompetisi Berbasis Web (Studi Kasus: Universitas Brawijaya)
+61,Sistem Deteksi Wearable Pada Training Angkat Beban Untuk Standing Dumbbell Curl Dengan Rekognisi Sequence Motion Menggunakan Arsitektur LSTM
+62,Implementasi Fault Tolerant Computer Systems dengan N-Modular Hardware Redundancy pada Permodelan Gerbang Logika NAND
+63,Deteksi Anomali Permukaan Jalan Berdasarkan Data Sensor Gerak Smartphone Menggunakan Metode Bidirectional Long Short Term Memory
+64,Klasifikasi Air Quality Index di Indonesia Menggunakan Convolutional Neural Network
+65,"Implementasi Perhitungan Zero Moment Point, Center of Mass, dan Zero Moment Point pada Pergerakan Robot Humanoid"
+66,Perancangan Wearable Vest Pendeteksi Jatuh Lansia Berbasis ESP-32 dan Sensor MPU9250 Menggunakan Algoritma Support Vector Machine
+67,Purwarupa Pelaporan Kecelakaan Kendaraan Menggunakan Akselerometer MPU-6050 Berbasis Arduino Uno
+68,Sistem Wearable Deteksi Postur Pada Pelatihan Otot Biceps dan Triceps Berbasis Angkat Beban Dengan Algoritma Random Forest
+69,Sistem Deteksi Dini Penyakit Parkinson Melalui Speech Pattern Menggunakan Metode Recurrence Quantification Analysis
+70,Penerapan Transformasi Wavelet Pada Koefisien Cepstral Mel untuk Mengenali Stress Pembicara
+71,Perancangan User Experience Aplikasi Mobile Marketplace Layanan Perawatan Tubuh dengan Menggunakan Pendekatan Design Thinking
+72,Perbandingan Kinerja Web Service Berbasis REST dan GraphQL pada Pengiriman Data Electrocardiogram (ECG)
+73,Pengembangan Sistem Pembelajaran Teori Dasar Paduan Suara Menggunakan Metode Gamifikasi (Studi Kasus: E-lite Voice)
+74,Deteksi Spam pada Short Message Service Menggunakan Convolutional Neural Network dengan Word Embedding dari Model Bahasa Besar
+75,Aplikasi Perencanaan Diet Personal Berbasis Machine Learning Untuk Menunjang Gaya Hidup Sehat
+76,Implementasi Sistem Autentikasi pada Aplikasi Berbasis Website Menggunakan Data Photoplethysmography (PPG)
+77,Alat Monitoring Pertanian Padi dengan Sistem Low Power Guna Menunjang Efisiensi Baterai
+78,Eksperimen Penerapan Framework Desain User Interface untuk Lanjut Usia pada PLN Mobile untuk Meningkatkan Usability kepada Pengguna Pra-Lanjut Usia
+79,Implementasi Algoritma Clefia 128 dan Time-Based One Time Password Sebagai Two-Factor Authentication untuk Meningkatkan Keamanan pada Proses Autentikasi
+80,Sistem Monitoring Laju Pernapasan pada Olahraga Yoga Berdasarkan Sinyal Elektrokardiogram Berbasis Shimmer
+81,Automasi Sistem Penguji Kerentanan SQL Injection pada Aplikasi Web Berbasis WordPress
+82,Pengembangan Aplikasi Mobile Klasifikasi Ekspresi Wajah Manusia pada Platform Android Menggunakan Arsitektur MobileNet
+83,Perancangan User Experience Aplikasi Learning Management System dengan Metode Human-Centered Design (Studi Kasus: IPB Consulting)
+84,Eksperimen Penerapan Fingerprint Login dan Card Layout untuk Peningkatan User Experience Aplikasi Gapura UB Berbasis Mobile
+85,Implementasi Sistem Deteksi Serangan Slowloris Pada Arsitektur Jaringan Software Defined Network Menggunakan Random Forest
+86,Pengembangan Aplikasi Realitas Virtual Pengenalan Geometri pada Sekolah Dasar Menggunakan Model ADDIE
+87,Pengoptimasi Deep Learning Untuk Prediksi Data Deret Waktu
+88,Sistem Rekomendasi Model Sandal Pada Home Industri Menggunakan Collaborative Filtering dan Algoritma Matrix Factorization
+89,Deteksi Objek Sampah Laut yang Efisien Menggunakan YOLO yang Dipangkas
+90,Pengembangan Multimodal Convolutional Neural Network untuk Grading Buah Jambu Kristal dengan Dua Perspektif Citra
+91,"Sistem Deteksi Penyakit Parkinson Melalui Speech Pattern Menggunakan Fitur Speech Rate, Pause Duration dan Mean Energy"
+92,Deteksi Nefropati Diabetik pada Pasien Diabetes Melitus Menggunakan Regresi Logistik
+93,Implementasi Sistem Monitoring Tegangan dan Arus pada Solar Panel untuk Catu Daya Sistem Benam
+94,Deteksi Kelelahan Otot pada Pengemudi Menggunakan Metode Root Mean Square Slope pada Sinyal Electromyogram
+95,Rancang Bangun Sistem Informasi Akademik Berbasis Web pada MAN 2 Kota Bima
+96,Pengembangan Aplikasi Smart Office untuk Karyawan dengan Fitur Kolaborasi dan Komunikasi Menggunakan Meta-Framework SvelteKit
+97,Deteksi Ekspresi Wajah untuk Mengetahui Keterlibatan Siswa dalam Pembelajaran Menggunakan Arsitektur MobileNetV3-Large
+98,Prediksi Financial Distress Menggunakan Algoritma ANFIS dengan Rasio Keuangan Altman Z-Score pada Emiten Sektor Basic Material di Bursa Efek Indonesia
+99,Klasifikasi Lesi Kulit dengan Bantuan Segmentasi Menggunakan Grad-CAM dalam Dua Tahap Convolutional Neural Network
+100,Pengembangan Aplikasi Berbagi Makanan (Food Sharing) Berbasis Mobile Menggunakan Framework Flutter
+101,Implementasi Chatbot Menggunakan Long Short Term Memory (LSTM) dengan Pendekatan Retrieval-Based (Studi Kasus: Fakultas Ilmu Komputer)
+102,Evaluasi Pengalaman Pemain pada Gim Hades Menggunakan Ubisoft Perceived Experience Questionnaire
+103,Perbandingan Pengalaman Bermain Gim Filkom Virtual Antara Pemain Hardcore dan Casual Menggunakan Ubisoft Perceived Experience Questionnaire (UPEQ)
+104,Navigasi Kursi Roda Pintar melalui Gerakan Kepala dengan YOLOv8 dan Koreksi Gamma pada Cahaya Rendah
+105,Pengembangan Aplikasi Sistem Informasi Manajemen Gudang Berbasis Web Menggunakan Metodologi Agile (Studi Kasus: CV. Jaya Laksa Lestari)
+106,Analisis Kinerja Tablet dan Smartphone dalam Menjalankan Fitur pada Aplikasi Pengelolaan Aset Gudang Bengkel Mobil Sars Racing dengan Pendekatan Eksperimental
+107,Perbandingan NaÃ¯ve Bayes dan K-Nearest Neighbor untuk Analisis Sentimen terhadap Ulasan Aplikasi Threads
+108,Sistem Deteksi Durasi Waktu Penyimpanan Susu Sapi Segar Berdasarkan Tingkat Keasaman dan Perubahan Warna Menggunakan Metode K-Nearest Neighbors (K-NN) Berbasis Arduino
+109,Perancangan User Experience Aplikasi Pemesanan Lapangan dan Pencarian Partner Olahraga Berbasis Website Menggunakan Metode Human Centered Design (Studi Kasus Kota Malang)
+110,Pengembangan Single Page Application Berbasis ReactJS untuk Usaha Percetakan Online (Studi Kasus: Global Grafika)
+111,Penerapan Adaptive Framing pada Generator Koefisien Frekuensi Mel untuk Sistem Klasifikasi Tipe Vokal
+112,Perancangan Lokalisasi pada Robot Humanoid Sepak Bola Menggunakan Metode Visual-Inertial Odometry (VIO)
+113,Perbandingan Penggunaan Aplikasi Berbasis Website dan Catatan Manual untuk Mengetahui Analisa Hasil Pencatatan Data Penduduk Usia Balita di Desa Mojorejo
+114,Prediksi Data Time Series dengan Pendekatan Deep Learning Menggunakan Metode Lag-Llama
+115,Penggunaan Model Tabular Retrieval-Based (TabR) dengan Clustering untuk Klasifikasi Data Tabular
+116,Analisis Sentimen terhadap Akuisisi Saham Tokopedia oleh TikTok Menggunakan NaÃ¯ve Bayes Berdasarkan Komentar YouTube
+117,Klasifikasi Emosi Manusia Berbasis Teks Menggunakan Pendekatan Model Bahasa Bidirectional Encoder Representations from Transformers (BERT)
+118,Analisis Sentimen Berbasis Aspek untuk Mengukur Dimensi Kepuasan Hidup Kota Malang pada Twitter Menggunakan BERT
+119,Perancangan Pengalaman Pengguna Aplikasi Bergerak Deteksi Dini Gangguan Kecemasan Menggunakan Metode Design Thinking
+120,"Analisis Performa Image Loader Library Glide, Coil, dan Fresco pada Aplikasi Berbasis Android (Studi Kasus: Aplikasi Berita)"
+121,Penerapan Prinsip Aestheticâ€“Usability Effect untuk Mengukur Tingkat Usability pada Aplikasi Mbanking BCA Mobile Menggunakan Usability Testing
+122,Purwarupa Sistem Pengatur Pergerakan Robot Manipulator Pemindah Barang pada Gudang Logistik Menggunakan Metode Inverse Kinematic
+123,Analisis Sentimen terhadap Ulasan Pelanggan UB Press Menggunakan Metode Learning Vector Quantization
+124,Penyimpanan dan Distribusi Multiple Rule dengan Protokol MQTT pada Master Station Smart Home
+125,Penerapan Pemodelan Topik Komentar Melalui Media Sosial Twitter Menggunakan Latent Dirichlet Allocation (Studi Kasus: Pemerintah Kota Malang)
+126,Eksperimen Penerapan Progressive Disclosure Guna Meningkatkan Pengalaman Pengguna Repository Brawijaya Knowledge Garden
+127,Analisis Perbandingan Pengaruh Metode Praproses Data dan Fine-Tuning terhadap Performa BERT dalam Klasifikasi Teks
+128,Sistem Pendeteksi Depresi Melalui Pola Suara Menggunakan Metode Formant Analysis
+129,Analisis Sentimen Berbasis Aspek pada Media Sosial mengenai Mobil Listrik Menggunakan Metode Bidirectional Long Short Term Memory dan NonNegative Matrix Factorization
+130,Simulasi Deteksi Keretakan Gedung Menggunakan Quadcopter Berbasis YOLOv8
+131,Eksperimen Penerapan React Context dan Redux Sebagai State Management pada Framework React-JS
+132,Sistem Pelacakan Kendaraan Umum Menggunakan Teknologi LoRa Berbasis IoT
+133,Pengembangan Aplikasi Pelaporan Tindak Kekerasan Seksual di Lingkungan Universitas Brawijaya Berbasis Website
+134,Desain dan Implementasi Penskala Otomatis AWS EC2 Instance Berbasis Weighted Moving Average dan Metrik Kustom untuk Aplikasi Kiosdeliv Kiosbeliv
+135,Analisis Sentimen Pendapat Masyarakat Mengenai Pemilu 2024 pada Platform Twitter/X Menggunakan Metode Support Vector Machine (SVM)
+136,Implementasi Ant Colony Optimization untuk Mencari Jalur Optimal Multipath pada Software Defined Network
+137,Mesin Catur Berbasis Neural Network Menggunakan Long Short Term Memory (LSTM)
+138,Eksperimen Penerapan Prinsip Konsistensi Visual Pada Aplikasi iPusnas (Studi Kasus: Tampilan Card) Untuk Meningkatkan Usability
+139,Klasifikasi Citra Facial Palsy Menggunakan Selected Region Facial Landmarks dan Extreme Learning Machine (ELM)
+140,Deteksi Pisang dengan Kematangan Secara Kimia Menggunakan Convolutional Neural Network
+141,Analisis Implementasi Metode Procedural Content Generation pada Gim Dungeon Crawler Berbasis Desktop
+142,Perancangan Sistem Informasi Web Admin Monitoring Energi Berbasis Dummy Load Internet of Thing untuk Pengambilan Keputusan PT. Myeco Teknologi Nusantara
+143,Analisis Sentimen Terhadap Program Indonesian International Student Mobility Award (IISMA) di Platform X/Twitter Menggunakan TF-IDF dan SVM
+144,Analisis Sentimen Pengguna Jalan Tol Tangerangâ€“Merak dengan Metode NaÃ¯ve Bayes dan Seleksi Fitur Query Expansion Ranking
+145,Evaluasi dan Perbaikan Pengalaman Pengguna Website Pemerintah Kab. Sidenreng Rappang dengan Metode Evaluasi Heuristic
+146,Implementasi Sistem Deteksi Stress Berbasis Machine Learning Berdasarkan Sinyal Photoplethysmogram dari Polar Verity Sense
+147,Perancangan Pengalaman Pengguna Aplikasi Human Resources Menggunakan Metode User-Centered Design
+148,Prediksi Pergerakan Harga Emas di Tengah Isu Resesi Global 2023 dengan Metode Multi Layer Perceptron
+149,Pengembangan Aplikasi Pemantauan Tindak Lanjut Hasil Pengawasan (Studi Kasus: Inspektorat Daerah Kabupaten Lombok Timur)
+150,Sistem Deteksi Dini Penyakit Parkinson Melalui Voice Pattern Menggunakan Fitur Jitter dan Shimmer
+151,Rancang Bangun Sistem Takaran Otomatis Biji Kopi Blend (Arabika dan Robusta) pada Mesin Grinder Kopi Berbasis Load Cell pada Arduino
+152,Pengembangan Aplikasi Perangkat Bergerak Pemeriksaan Awal Depresi dengan Menerapkan Metode Prototyping Berbasis Android
+153,Analisis Variasi Ekstraksi Fitur dan Klasifikasi dengan Noise Reduction untuk Pengenalan Navigasi Suara pada Smart Wheelchair
+154,Analisis Pengaruh Rekayasa Penggunaan Energi Terhadap Pengiriman Data pada Routing Mobile Ad Hoc Network (MANET) dengan Protokol DSDV
+155,Augmentasi Data Berbasis Pencampuran Secara Komprehensif untuk Deteksi Penyakit Daun Padi di Alam Bebas
+156,Klasifikasi Teks Bahasa Indonesia pada Laporan Kecelakaan Lalu Lintas Menggunakan Metode Human Factor Analysis and Classification System (HFACS) dan Model IndoBERT
+157,Sistem Klasifikasi Tekanan Ban Sepeda Motor Berdasarkan Data Time Series Sensor MPU-6050 Menggunakan Algoritma Deep Learning
+158,Analisis Sentimen Masyarakat terhadap Kereta Cepat Whoosh pada Platform X Menggunakan IndoBERT
+159,Anak Baik: Implementasi Large Language Model Etis Berbahasa Indonesia dengan Metode Low Rank Adaptation
+160,Implementasi Komunikasi Multihop pada Sistem Monitoring Tempat Sampah Berbasis ESP-NOW
+161,"Eksperimen Penerapan Prinsip Consistency, Zebra Stripes, dan Peningkatan Clickable Element guna Meningkatkan User Experience Website SIAM UB"
+162,Eksplorasi Skema Reproduksi Algoritma Genetika untuk Vehicle Routing Problem dengan Time Windows (Studi Kasus: Anekapay)
+163,Perancangan User Experience Aplikasi Penjualan Properti dengan Metode Human Centered Design (HCD) (Studi Kasus: PT. Cakrawala Agrapana Indonesia)
+164,Reduksi Fitur pada Sistem Wearable Alat Latih Otot Bisep dengan Kombinasi Algoritma Principal Component Analysis dan Random Forest
+165,Sistem Klasifikasi Genre Musik Berdasarkan Ritme dan Frekuensi Menggunakan Ekstraksi Fitur MFCC dan F0 dengan Algoritma Decision Tree
+166,Pengembangan Platform Laboratorium Virtual untuk Praktikum Perkuliahan Jaringan Komputer dengan Menggunakan Mininet
+167,Perancangan Sistem Pendukung Keputusan Pemilihan Menu Pendamping ASI dengan Metode MOORA
+168,Pengembangan Sistem Manajemen Data Perencanaan Karir Mahasiswa pada Career Apps Dashboard (Studi Kasus: Direktorat Pengembangan Karier dan Alumni Universitas Brawijaya)
+169,Analisis Sentimen Kebijakan Ekspor Pasir Laut pada Sosial Media Twitter Menggunakan Algoritma Support Vector Machine
+170,Pengembangan Aplikasi Mobile Self-Care untuk Mahasiswa Berbasis Android dengan Pendekatan Gamifikasi
+171,Analisis Perbandingan Kinerja Scripting API UnityEvent dan C# Event untuk Observer Pattern
+172,Analisis Sentimen Berita Pemblokiran TikTok Shop pada Kolom Komentar YouTube Menggunakan Long Short Term Memory
+173,Algoritma YOLOv8 dan ByteTrack pada Sistem Penghitungan Penumpang Otomatis dalam Kondisi Wajah Penumpang yang Dikaburkan
+174,Pengembangan Aplikasi Sistem Informasi Layanan Tabungan Nasabah Berbasis Web (Studi Kasus: Bank Sampah RW 09 Kelurahan Jatisari Kota Bekasi)
+175,Perancangan User Experience Aplikasi Pendaftaran Pasien Menggunakan Metode Design Thinking dan Task Completion Time (Studi Kasus: RSUD dr. Abdoer Rahem Situbondo)
+176,Klasifikasi Suara Sirene Kendaraan Berbasis MFCC untuk Meningkatkan Efisiensi Sistem Keamanan Lalu Lintas
+177,Sistem Monitoring Target Heart Rate pada Aktivitas Berlari Menggunakan Sinyal Electrocardiography Berbasis Shimmer
+178,Implementasi Algoritma Hashing BLAKE3 pada Sistem Komputasi Awan Google Cloud Computing
+179,Perancangan Pengalaman Pengguna Aplikasi Penyewaan Alat Foto dan Video Berbasis Website Menggunakan Pendekatan Human Centered Design (HCD) (Studi Kasus: Aceh Camera)
+180,Implementasi Over The Air Update Firmware Secara Massal pada ESP8266 untuk Perangkat Internet of Things
+181,Pengembangan Aplikasi Perpustakaan Berbasis Website pada SDN Bandungrejosari 4 Malang
+182,Implementasi Penskalaan Otomatis Kustom pada AWS Berbasis Kebijakan dengan Algoritma Exponentially Weighted Moving Average
+183,Implementasi Time-Based One-Time Password Menggunakan Algoritma PHOTON untuk Autentikasi Dua Faktor
+184,Analisis Efektivitas Glaze dan Nightshade dalam Perlindungan Karya Seni Digital Menggunakan Image Quality Assessment
+185,Pengembangan Aplikasi Deteksi Allergen pada Makanan Menggunakan Convolutional Neural Network Berbasis Android
+186,Rekayasa Traffic pada MANET Berdasarkan Tingkat Energi di Suatu Node
+187,Klasifikasi Emosi Teks Menggunakan Model Ensemble RoBERTa dan XLNet dengan Meta Classifier Support Vector Machine
+188,"Pengembangan Sistem Informasi Manajemen Jual, Beli, dan Produksi UD Purnama Jaya"
+189,Analisis Pengaruh Fitur Aplikasi Instagram dan Instagram Lite dalam Aspek Performa Transfer Data terhadap Kepuasan Pengguna
+190,Penerapan Machine Learning Extreme Gradient Boosting dalam Klasifikasi Potensi Tsunami Berdasarkan Data Gempa Bumi
+191,Eksperimen Penerapan Prinsip Consistency and Standards pada Aplikasi Alfagift dalam Rangka Meningkatkan Usability
+192,Aplikasi Edukasi Pengenalan dan Pengelompokan Tumbuhan Langka di Nusantara Menggunakan Metode V-Model untuk Implementasi Android
+193,Perancangan Pengalaman Pengguna Aplikasi Pemesanan Makanan pada Kantin Creative Land Universitas Brawijaya Berbasis Website dengan Menggunakan Metode Design Thinking
+194,Analisis Perbandingan Titik Optimal Sensor MPU6050 pada Latihan Angkat Beban untuk Otot Biceps dengan Metode F-Test dan Ratio Games
+195,Pemodelan Prediktif Harga Saham Menggunakan Simple Moving Average dengan Metode Long Short-Term Memory
+196,Modifikasi Algoritma Dijkstra untuk Penentuan Multi-Path dalam Topologi Jaringan Sensor Nirkabel
+197,Pengembangan IoT Gateway Terdistribusi Berbasis Kubernetes
+198,Analisis Investigasi Forensik Smartphone Android Terhadap Tindakan Cybercrime Menggunakan Framework Digital Forensic Model Based on Malaysian Investigation Process
+199,Perbandingan Metode Autoscaling Vertical Pod Autoscaler dan Horizontal Pod Autoscaler Kubernetes pada Google Cloud Platform
+200,Perbandingan Kinerja Model YOLOv6 dan YOLOv7 dalam Mendeteksi Sampah Perairan
+201,Implementasi Algoritma Ant Colony Optimization untuk Rekomendasi Rute Terpendek pada Usaha Thrifting di Kota Malang
+202,Evaluasi dan Perbaikan User Experience Aplikasi BIMO Mahasiswa Menggunakan Usability Testing dengan Pendekatan Human Centered Design (HCD)
+203,Perancangan Pengalaman Pengguna E-Learning Pendamping Pelatihan Cybersecurity
+204,Pengembangan Wearable Device untuk Deteksi Postur Duduk Manusia Berbasis Data Sensor MPU6050 Menggunakan Metode Support Vector Machine
+205,Evaluasi dan Perbaikan Pengalaman Pengguna Menggunakan Metode Usability Testing dan User Experience Questionnaire (UEQ) dengan Pendekatan Human Centered Design (Studi Kasus: Call Me Tour & Travel Malang)
+206,Pengembangan Aplikasi Bimbingan Akademik Mahasiswa Filkom Menggunakan Pendekatan Multi-Platform dengan Metode Agile System Development
+207,Perbandingan Implementasi Material Design 2 dan 3 pada Aplikasi Perangkat Bergerak untuk Pemesanan Jasa Binatu
+208,Perancangan User Experience Aplikasi Pencarian Pendamping Pembelajaran Pemrograman di Universitas Brawijaya dengan Metode User Centered Design
+209,Pengembangan Aplikasi Janur untuk Booking Vendor Pernikahan dengan Teknologi 360 Derajat Foto Berbasis Mobile
+210,Perancangan User Experience Aplikasi Pembelajaran Bahasa Korea dengan Konsep Gamification Menggunakan Metode Human Centered Design
+211,Penerapan Arsitektur BERT2BERT pada Model Respon Dialog Chatbot Berbahasa Indonesia dengan Dataset Berukuran Terbatas
+212,Analisis Estimasi Tarikan Gerakan Terhadap Gerakan Mengenggam Berbagai Objek pada Prostetik Tangan Bionik Menggunakan Regresi Linier
+213,Analisis Sentimen Berbasis Aspek terhadap Ulasan Game Honkai Impact 3rd Menggunakan IndoBERT
+214,Pengembangan Aplikasi Manajemen Inventarisasi dan Keuangan Museum Brawijaya Malang Berbasis Website
+215,Pengembangan Aplikasi Penghemat Listrik dengan Otomatisasi Monitoring dan Manajemen Listrik untuk Rumah Tangga
+216,Analisis Sentimen Opini Masyarakat terhadap Fenomena TikTokShop Menggunakan Metode K-Nearest Neighbor Berbasis N-Gram dengan Seleksi Fitur Information Gain
+217,Deteksi Tingkat Engagement Menggunakan Facial Extraction dengan Convolutional Neural Network pada Stimulus Pembelajaran E-Learning
+218,Optimasi Parameter Support Vector Machine dengan Algoritma Genetika untuk Meningkatkan Hasil Klasifikasi Indeks Massa Tubuh pada Lansia
+219,Sistem Informasi Manajemen Pekerjaan dan Barang Proyek Pemeliharaan Industri Berbasis Web (Studi Kasus: PT. Karunia Utama Maju)
+220,Optimasi Parameter Support Vector Machine dengan Algoritma Genetika untuk Klasifikasi Jenis Cyberbullying Berbasis Teks pada Post di Twitter/X
+221,Desain dan Analisis Planar Koil Sirkular pada Sistem Wireless Power Transfer
+222,Klasifikasi Kerusakan Permukaan Jalan Menggunakan Model MobileNetV3-Small
+223,Implementasi Perangkat Pengendali Game Snowboard â€œSNOWâ€ Menggunakan Sensor IMU dengan Metode Random Forest
+224,Sistem Pendukung Keputusan untuk Mencari Calon Karyawan dari Mahasiswa yang Telah Lulus Menggunakan Metode Fuzzy Tsukamoto
+225,Evaluasi Aplikasi Gapura UB dengan Pendekatan Human Centered Design: Studi Kasus Peningkatan User Experience dan Usability
+226,Implementasi Load Balancing pada Cluster Server Berbasis Raspberry Pi Memanfaatkan Algoritma Least Connection
+227,Pengembangan Sistem Informasi Atlet KONI Kota Malang Berbasis Website Menggunakan Framework Laravel
+228,Optimalisasi LSTM dan Bi-LSTM untuk Deteksi Kata Bahasa Isyarat SIBI Lingkup Medis dengan Reduksi Landmark
+229,Mekanisme Penyediaan Layanan pada Perangkat Smart Home Berbasis ESP32 Menggunakan Pendekatan ANN
+230,Eksperimen Penerapan Web Design and Usability Guidelines pada Online Public Access Catalog Universitas Brawijaya
+231,Eksperimen Penerapan Desain F-Pattern dan Z-Pattern pada Perancangan Website AKAR Studio
+232,Pengembangan Sistem Layanan Mandiri untuk Toko Ritel di Kota Malang Sebagai Solusi Permasalahan Perbelanjaan Berbasis Web (Studi Kasus: PT. Petrolux Arya Mandala)
+233,"Pengembangan Gim Edukasi Interaktif Math Bridge untuk Peningkatan Pengetahuan Matematika Siswa Sekolah Dasar Menggunakan Framework DPE (Design, Play, and Experience)"
+234,Prediksi Penjualan Buku Menggunakan Metode Extreme Learning Machine (Studi Kasus: UB Press)
+235,Sistem Pengaturan Agroklimat Berbasis IoT pada Budidaya Vanili Menggunakan Metode Fuzzy
+236,Perancangan User Experience untuk Aplikasi Pengobatan Stuttering Bagi Penderita Stuttering di ISC (Indonesian Stuttering Community) Menggunakan Metode Design Thinking
+237,Sistem Rekomendasi Minuman di Kedai Kopi Kalpa Malang Menggunakan Metode Content Based Filtering dengan Algoritma Random Forest
+238,Sistem Bantu Wearable pada Latihan Angkat Beban untuk Otot Biseps Menggunakan Sensor MPU6050 dengan Metode Random Forest
+239,Klasifikasi Emosi pada Teks Tweet Bahasa Indonesia Menggunakan BERT dan Arsitektur Dual Channel
+240,Penerapan Arsitektur MobileNetV2 dengan Convolutional Block Attention Module untuk Klasifikasi Emosi Berdasarkan Ekspresi Wajah Pengemudi
+241,Klasifikasi Ekspresi Wajah Menggunakan Region Selected Facial Landmarks Extraction dan Convolutional Neural Network (CNN)
+242,Klasifikasi Tingkatan Stres Kerja Berbasis Electroencephalogram dengan Convolutional Neural Networkâ€“Long Short-Term Memory
+243,Studi Implementasi Skalabilitas pada Sistem Inferensi Data Elektrokardiogram Berbasis Cloud
+244,Rekomendasi Menu dengan Bahan Makanan Alternatif Berdasarkan Kategorisasi Nutrisi Menggunakan K-Means dan BERT
+245,Perancangan Pengalaman Pengguna Aplikasi Gim Edukasi Pengurangan Risiko Bencana di Kota Batu Menggunakan Metode Human-Centered Design
+246,Pengembangan Aplikasi Perangkat Bergerak Sistem Pengenalan dan Belajar Wayang Kulit Berbasis Android: Studi Kasus Lingkungan MAN Insan Cendekia
+247,Sistem Prediksi Genre Musik dan Penyediaan Tautan Rekomendasi Daftar Putar Menggunakan Teknik STFT dan Decision Tree Machine Learning
+248,Sistem Pendeteksi Kelelahan Otot pada Biceps Brachii Menggunakan Fitur Root Mean Square dan Klasifikasi Random Forest
+249,Pengembangan Model Deteksi Glaukoma dengan Mengoptimalkan Convolutional Neural Network Menggunakan Weighted Loss
+250,Eksperimen Penerapan Heuristis Visibilitas dan Kesesuaian pada Antarmuka Dashboard Website KKN UB Guna Meningkatkan Usability
+251,"Pengembangan Aplikasi Perangkat Bergerak Sistem Manajemen Pembelian dan Patungan Hewan Kurban Berbasis Android (Studi Kasus Masjid Al Huda, Malang)"
+252,Perbandingan Performa Arsitektur Multi Page Application dan Single Page Application pada Aplikasi Ujian Tulis Daring Berbasis Website
+253,Analisis Load Balancing Menggunakan Mininet-WiFi
+254,Penerapan Metode Formant Analysis dalam Sistem Analisis Pola Suara untuk Deteksi Dini Penyakit Parkinson
+255,Analisis Ekspresi Mikro dalam Pengenalan Emosi pada Komunikasi Manusia Menggunakan Metode Arsitektur EfficientNet-B0
+256,Perancangan Pengalaman Pengguna Aplikasi Mobile Perencanaan Liburan Menggunakan Metode Design Thinking
+257,Deteksi Mutasi EGFR pada Kanker Paru Menggunakan Extreme Gradient Boosting
+258,Eksplorasi Perbandingan Pengaruh Metode Lossless Compression Terhadap Konsumsi Energi pada Wireless Sensor Network
+259,Klasifikasi Terumbu Karang Menggunakan Convolutional Neural Network
+260,Klasifikasi Spam pada Short Message Service (SMS) Menggunakan Support Vector Machine
+261,Perbandingan Performa Klasifikasi Data Tabular Menggunakan Model Deep Learning TabR dan TabNet
+262,"Eksperimen Penerapan Desain Soft Boundary, Hard Boundary, dan Hide Non-Essential Information pada Aplikasi Access by KAI untuk Meningkatkan Usability"
+263,Implementasi Jaringan Permissioned Blockchain pada Sistem E-Voting Pemilwa untuk Menjamin Autentikasi Pemilih dan Integritas Data
+264,Perancangan Pengalaman Pengguna E-Commerce Berbasis Website Menggunakan Metode Human-Centered Design
+265,Penerapan Model LSTM untuk Analisis Sentimen Pendapat Masyarakat Mengenai Resesi pada Komentar YouTube
+266,Evaluasi Playtesting Gim War Thunder Menggunakan Metode MDA Framework
+267,Deteksi Kategori Aspek pada Ulasan Restoran dengan Metode Support Vector Machine
+268,Sistem Deteksi Stres Menggunakan Metode Support Vector Machine dengan Fitur RMSSD dan pNN50
+269,Perancangan Pengalaman Pengguna Aplikasi Jasa Haji dan Umrah Berbasis Website Menggunakan Metode Design Thinking (Studi Kasus: PT Global Tour & Travel)
+270,Analisis Peramalan Curah Hujan Menggunakan Metode Mesin Pembelajaran Ekstrim (Studi Kasus: Stasiun Klimatologi Jawa Timur)
+271,Analisis Korelasi Fixation dan Beban Kognitif pada Pengguna Lansia dengan Eye Tracking pada Aplikasi Komunikasi dan Media Sosial
+272,Sistem Deteksi Depresi Melalui Pengenalan Pola Suara dengan Mengimplementasikan Metode Voice Quality Analysis
+273,Perancangan Pengalaman Pengguna Aplikasi Layanan Ambulans Puskesmas Sumberpucung Kabupaten Malang Menggunakan Human-Centered Design
+274,Pengembangan Game Edukasi Si Kancil Berbasis Android Menggunakan Metode Pengembangan Sistem MDLC (Multimedia Development Life Cycle)
+275,Implementasi Raspberry Pi 5 Pulse Width Modulation pada Sistem Penghantar Daya Nirkabel
+276,Kendali Kursi Roda Pintar Berdasarkan Suara pada Lingkungan Bising Menggunakan GFCC dan ResNet50 Berbasis TX2
+277,Deteksi Bola pada Robot Humanoid Sepak Bola Menggunakan Haar Cascade dan HSV
+278,Optimalisasi Parameter Long Short Term Memory Menggunakan Genetic Algorithm untuk Klasifikasi Fungsi Senyawa Aktif pada Notasi SMILES
+279,Pengembangan Aplikasi Adopsi Kucing Ras Bersertifikat pada Mobile Berbasis PWA (Progressive Web Apps) (Studi Kasus Lorem Ipsum Cattery di Gresik)
+280,Variational Mode Decomposition dan Linear Embedding untuk Prediksi Data Deret Waktu
+281,Analisis Pengalaman Pengguna pada Aplikasi Coursera dan edX Menggunakan User Experience Questionnaire
+282,Pemodelan Topik Risiko Bunuh Diri Berdasarkan Konten Media Sosial dengan Latent Dirichlet Allocation
+283,Analisis Sentimen pada Sosial Media Twitter Terhadap Pembelajaran Hybrid di Tengah Pandemi Covid-19 dengan Metode K-Nearest Neighbor
+284,Pengembangan Aplikasi Penyedia Lowongan Magang Remote Berbasis Android untuk Mahasiswa FILKOM Universitas Brawijaya
+285,Pengembangan Sistem Perangkat Lunak Inspeksi Visual untuk Meningkatkan Jaminan Kualitas Produk (Studi Kasus pada Perusahaan Otomotif Indonesia)
+286,Klasifikasi Penyakit Alzheimer pada Citra MRI Menggunakan Pretrained VGG-19 dan Pengolahan Citra CLAHE
+287,Evaluasi User Experience pada Aplikasi Neobank dan Seabank Menggunakan Usability Testing dan User Experience Questionnaire (UEQ)
+288,Penerapan Progressive Disclosure dan Hierarki pada Aplikasi M.Tix untuk Meningkatkan Usability
+289,Komparasi Performa Aplikasi Native dan Aplikasi Lintas Platform Android (Studi Kasus Mobile AR)
+290,Prediksi Harga Saham Menggunakan Explainable Multivariate Deep Transformer
+291,Deteksi Mutasi pada Kanker Paru Melalui Citra CT-Scan dengan Penerapan Model Convolutional Neural Networks (CNN) dan Optimizer Adam
+292,Otomasi Simulasi Transfer Daya Nirkabel Dinamis dengan Double Coil Receiver Menggunakan LTspice
+293,Analisis Teknik Embedding Model NV-Embed pada Large Language Models Berbasis Retrieval-Augmented Generation
+294,Thunder Ray: Pendeteksi Gerakan Tinju Menggunakan Sensor MPU6050 dan Metode Random Forest
+295,Pengembangan Aplikasi Perangkat Bergerak Pembelajaran Bahasa Isyarat Menggunakan Metode Prototyping Berbasis Android (Studi Kasus: Mahasiswa FILKOM Universitas Brawijaya)
+296,Sistem Rekomendasi Film Berbasis Konten Menggunakan Fitur Genre dan Word Embedding BERT
+297,Pembangunan Sistem Informasi Akademik Sekolah Berbasis Website (Studi Kasus: Sekolah Tahfizh Ibnu Masâ€™ud)
+298,Implementasi Fuzzy Mamdani untuk Mengoptimalkan Gerakan Jari pada Lengan Prostetik Bionik Berbasis Wearable Electromyography Armband Sensor
+299,Replicate Voters Berbasis Triple Modular Redundancy untuk Alat Pendeteksi Suhu dan Kelembapan pada Monitoring Silo Tepung Gandum
+300,Penerapan Cosine Similarity untuk Deteksi Persamaan Sumber Kode Java
+301,Perancangan User Experience Website PT. Sinar Barokah Cipta Mahardhika Menggunakan Metode Design Thinking
+302,Deteksi Permukaan Jalan Minim Cahaya Menggunakan AutoContrast dan YOLOv8n untuk Parameter Kecepatan Kursi Roda
+303,Implementasi Ekstraksi Gammatone-Frequency Cepstral Coefficient dan Klasifikasi Hidden Markov Model dalam Identifikasi Emosi Menggunakan Suara Jantung
+304,Klasifikasi Emosi pada Raut Wajah Pelajar Menggunakan Ekstraktor Fitur Face Mesh dan Metode Support Vector Machine
+305,Analisis Karakteristik Pelanggan Menggunakan Metode RFM-DL dan Algoritma DBSCAN
+306,Implementasi Algoritme Elephant Dumbo untuk Proses Enkripsi Pengiriman Data pada Sensor GPS Berbasis IoT dengan Protokol Modul NRF24L01
+307,Eksperimen Penerapan Node.js dan Bun sebagai Platform Runtime pada Framework Express
+308,Perbandingan Kinerja Algoritme Prim & Kill dan Algoritme Twist & Merge dalam Pembuatan Labirin
+309,Pengembangan Aplikasi Perangkat Bergerak Panduan Resep Masakan Menggunakan Metode Klasifikasi Gambar Berbasis Android
+310,Mekanisme Penyimpanan dan Eksekusi Rule Terdistribusi dengan Protokol ESP-NOW pada Smart Home
+311,Evaluasi Perbandingan Pengalaman Pengguna Aplikasi Survey (Studi Kasus: Pengguna Aplikasi Survey di Lingkungan Kementerian Pendidikan dan Kebudayaan)
+312,"Eksperimen Penerapan Formulir Satu Halaman dan Multi-Halaman, Infinite Scrolling dan Pagination Pages, serta Modal dan Nonmodal Dialog"
+313,Deteksi Gambar Sintetis Buatan AI dari Berbagai Generator Menggunakan Gated Expert Convolutional Neural Network
+314,Prediksi Data Time Series dengan Pendekatan Deep Learning Menggunakan Metode Chronos
+315,Implementasi Augmented Reality Menggunakan Marker Based Tracking untuk Informasi Gedung Fakultas Ilmu Komputer Berbasis Android
+316,Perancangan User Experience Aplikasi Monitoring Ekspedisi Kendaraan Berat Berbasis Mobile Menggunakan Metode Human-Centered Design
+317,Personalisasi Genre Playlist Musik Berdasarkan Ritme dan Tempo Menggunakan Deteksi Onset dan Spectral Contrast
+318,Eksperimen Penerapan Prinsip Flexibility and Efficiency pada Perancangan Fitur To-Do Aplikasi Website BRONE UB untuk Meningkatkan Usability
+319,Evaluasi dan Perbaikan User Experience pada Aplikasi Android Menggunakan User Experience Questionnaire (UEQ) dan Usability Testing (Studi Kasus: Gunung Harta Transport Solutions)
+320,Pengembangan Media Pembelajaran Bahasa dan Aksara Korea (Hangul) dengan Teknologi Augmented Reality
+321,Prediksi Dengue Shock Syndrome pada Pasien Demam Berdarah Menggunakan Metode Extreme Learning Machine
+322,Optimasi Penempatan Node Relai pada Jaringan WSN Menggunakan Algoritma A*
+323,Pengembangan Sistem Pengelolaan Katering Berbasis Web (Studi Kasus: PT. Inggit Seafood Catering)
+324,Klasifikasi Pengenalan Ekspresi Wajah Manusia Menggunakan Metode CNN dengan Arsitektur Visual Geometry Group (VGG-Net)
+325,Perancangan Model Artificial Neural Network untuk Klasifikasi Posisi Jatuh Robot Humanoid dengan Sensor IMU
+326,Optimasi Biaya Persediaan Barang pada Industri Alat Berat untuk Spare Part Menggunakan Particle Swarm Optimization (PSO) Berdasarkan Prediksi Penjualan
+327,Klasifikasi Dokumen Berita Berbahasa Indonesia Menggunakan K-Nearest Neighbours
+328,Simulasi Buck Converter pada Perancangan Alat Pengisian Daya Baterai LiPo
+329,Analisis Dampak Penggunaan Fitur SPayLater pada Aplikasi Shopee terhadap Perilaku Konsumtif Warga DKI Jakarta
+330,"Komparasi Antara Tiga Teknik Wavelet Transform untuk Inferensi Klasifikasi Sinyal EKG (CWT, DWT, dan SWT)"
+331,Implementasi Adaptive Neuro-Fuzzy Inference System pada Sistem Deteksi Kelelahan Mental Berbasis Sinyal Electroencephalogram
+332,Klasterisasi Citra X-Ray Dada Menggunakan Convolutional Autoencoder untuk Deteksi Penyakit Paru-Paru
+333,Pengembangan Web Portal Bangunan Bersejarah dengan Modul 360 View dan Modul 3D
+334,"Analisis Perbandingan Fitur Waveform Length, Mean Absolute Value, dan Root Mean Square pada Lengan Prostetik Bionik Berbasis Wearable Electromyography Armband Sensor"
+335,Pengembangan Aplikasi Mobile Tracker Berat Badan dan Rekomendasi Exercise Planner dengan Metode Waterfall (Studi Kasus: Fakultas Ilmu Komputer Universitas Brawijaya)
+336,Pengembangan Aplikasi Mobile Tracker Berat Badan dan Rekomendasi Exercise Planner dengan Metode Scrum (Studi Kasus: Fakultas Ilmu Komputer Universitas Brawijaya)
+337,Pengembangan Gim Edukasi untuk Meningkatkan Kemampuan Identifikasi Plagiarisme Menggunakan Model ADDIE (Studi Kasus FILKOM UB)
+338,Pengembangan Pembagian Beban Kerja Server Cluster Docker Swarm Berbasis Raspberry dengan Metode Load Balancer IP Hash serta Terautomasi Ansible
+339,Implementasi dan Analisis Performa Algoritma Enkripsi ChaCha20 Berbasis Protokol Komunikasi ESP-NOW pada Wireless Sensor Network
+340,Sistem Rekomendasi Gaya Rambut Menggunakan Algoritma Matrix Factorization
+341,Evaluasi Usability dan Perbaikan User Experience Aplikasi M-Paspor Menggunakan Pendekatan 4D Framework
+342,Pembuatan Pola Batik Sintetis Berdasarkan Pengondisian Teks Menggunakan Model Difusi Laten dengan LoRA dan Classifier-Free Guidance
+343,Pengembangan Aplikasi Pemesanan Layanan Pendampingan Pembelajaran Pemrograman di Universitas Brawijaya Berbasis Progressive Web App
+344,Perbandingan Pengalaman Pengguna Aplikasi Mobile Digital Wallet Menggunakan Usability Testing
+345,Perancangan Aplikasi Pengelola Keuangan Pribadi Berbasis Mobile dengan Metode Design Thinking (Studi Kasus: Mahasiswa FILKOM UB)
+346,Klasifikasi Tipe Kematangan Pisang Menggunakan Metode Ensemble Convolutional Neural Network (CNN)
+347,Klasifikasi Donatur pada Yayasan Jajan Pahala Menggunakan Algoritma Random Forest
+348,Pengendali Kualitas Air Akuarium Ikan Guppy Berdasarkan Derajat Keasaman dan Zat Padat Terlarut Menggunakan Fuzzy
+349,Pengembangan Aplikasi Mobile Health Berbasis Android untuk Mengetahui Pengaruh Self-Care Management terhadap Pasien Tuberkulosis (TBC)
+350,Analisis Sentimen untuk Klasifikasi Komentar pada Pembelajaran E-Learning Menggunakan Metode Support Vector Machine
+351,Eksperimen Penerapan Hukum Miller pada Halaman Jadwal Dokter dalam Website Rumah Sakit Universitas Brawijaya
+352,Perancangan Antarmuka pada Sistem Informasi Investasi dan Pemasaran Domba Digital Masyarakat 5.0 Menggunakan Metode Human-Centered Design (HCD)
+353,Eksperimen Penerapan Information Architecture Berdasarkan Mental Model Pengguna pada Aplikasi Situbondo Ojek Kurir guna Meningkatkan Usability
+354,Perancangan User Experience Aplikasi Edukasi Perawatan Osteoarthritis Menggunakan Metode Design Thinking
+355,Analisis Statistika dengan Test Suite DieHarder Terhadap Penerapan Algoritme SHA-2 dalam Mekanisme Hash_DRBG
+356,Pengembangan Aplikasi Pelatihan Pengucapan Bahasa Inggris di Sekolah Menengah Atas Berbasis Platform iOS Menggunakan SFSpeechRecognizer
+357,Klasifikasi Emosi pada Teks Menggunakan Model Ensemble RoBERTa dan ALBERT dengan Meta Classifier XGBoost
+358,Perancangan dan Pengembangan Aplikasi Berbasis Gamification untuk Meningkatkan Partisipasi Masyarakat dalam Pengelolaan Sampah
+359,Pengembangan Plugin Quantizer Tangga Nada Pelog dan Slendro pada VCV Rack
+360,Implementasi Metode Kalman Filter dan Model YOLOv8n untuk Fitur Human-Following pada Kursi Roda Pintar
+361,Pengembangan Media Pembelajaran Pengenalan Objek Penting Masjidil Haram untuk Anak Usia Dini Berbasis Augmented Reality
+362,Pengembangan Game Pengenalan Wadai Banjar 41 Macam Berbasis Virtual Reality dengan Kendali Tangan Tanpa Controller
+363,Sistem Pengatur Kecepatan Motor Robot Beroda untuk Mengurangi Selip Menggunakan Metode PID
+364,Pengembangan Sistem Informasi Profil dan Layanan Desa Popoh Berbasis Website
+365,Evaluasi Performa Model Klasifikasi Detak Jantung Berbasis LSTM pada Perangkat Tepi
+366,Perbandingan Model Navigasi pada Sistem Informasi Berbasis Web Masjid Al-Muâ€™minun Menggunakan Metode Usability Testing
+367,Sistem Monitoring Lingkungan untuk Budidaya Tanaman Sawi (Brassica juncea L.) Menggunakan Fuzzy dan Android
+368,Klasifikasi Teks untuk Analisis Emosi Menggunakan Fine-Tuning Model Ensemble RoBERTa-LSTM dan RoBERTa-GRU dengan SVM
+369,Pengembangan Sistem Manajemen Laundry dengan Perencanaan Stok Menggunakan Logika Fuzzy Time Series
+370,Perbandingan Teknik Validasi 80â€“20 Split dan Walk Forward dalam Prediksi Kasus Covid-19 di Indonesia Menggunakan Model ARIMA
+371,Kombinasi Hasil Inferensi YOLOv8 dan Faster R-CNN dalam Inspeksi Kualitas Underbody Mobil (Studi Kasus pada Perusahaan Otomotif Indonesia)
+372,Penerapan Modifikasi YOLOv5 Menggunakan Algoritma CBAM untuk Mendeteksi Kebenaran Posisi Pemasangan Relay pada Kendaraan Toyota Fortuner (Studi Kasus: PT Toyota Motor Manufacturing Indonesia)
+373,Pengembangan Internet of Things (IoT) dalam Perekaman Data Iklim Mikro dengan Platform ThingsBoard
+374,Implementasi Metode Deep Learning Menggunakan YOLOv5 dan DeepSORT untuk Menghitung Kendaraan pada CCTV dalam Kondisi Pencahayaan Rendah (Studi Kasus di Lingkungan Universitas Brawijaya)
+375,Perancangan Pengalaman Pengguna Aplikasi Penagihan Iuran oleh Kader Jaminan Kesehatan Nasional (JKN) dengan Metode Human-Centered Design (Studi Kasus: BPJS Kesehatan Kantor Cabang Kota Malang)
+376,Implementasi Algoritme PHOTON-Beetle untuk Mengamankan Data Sensor Berbasis Wireless Sensor Network dengan Modul nRF24L01
+377,Deteksi Anomali Permukaan Jalan Berdasarkan Data Sensor Gerak Smartphone Menggunakan Metode Bidirectional Long Short-Term Memory
+378,Penerapan Transformasi Wavelet pada Koefisien Cepstral Mel untuk Mengenali Stres Pembicara
+379,Perancangan User Experience Aplikasi Mobile Marketplace Layanan Perawatan Tubuh dengan Pendekatan Design Thinking
+380,Eksperimen Penerapan Framework Desain User Interface untuk Lanjut Usia pada PLN Mobile untuk Meningkatkan Usability pada Pengguna Pra-Lanjut Usia
+381,Implementasi Algoritma Clefia 128 dan Time-Based One Time Password sebagai Two-Factor Authentication untuk Meningkatkan Keamanan Proses Autentikasi
+382,Implementasi Sistem Deteksi Serangan Slowloris pada Arsitektur Jaringan Software-Defined Network Menggunakan Random Forest
+383,"Sistem Deteksi Penyakit Parkinson Melalui Speech Pattern Menggunakan Fitur Speech Rate, Pause Duration, dan Mean Energy"
+384,Peningkatan Performansi Deteksi Stres Melalui Sinyal Suara Menggunakan Algoritme CNN Transformer Encoder (Magister)
+385,Perancangan User Experience Aplikasi Pemesanan Lapangan dan Pencarian Partner Olahraga Berbasis Website Menggunakan Metode Human-Centered Design (Studi Kasus Kota Malang)
+386,Perbandingan Penggunaan Aplikasi Berbasis Website dan Catatan Manual untuk Mengetahui Analisis Hasil Pencatatan Data Penduduk Usia Balita di Desa Mojorejo
+387,Klasifikasi Emosi Manusia Berbasis Teks Menggunakan Pendekatan Model Bahasa BERT
+388,Penerapan Pemodelan Topik Komentar Media Sosial Twitter Menggunakan Latent Dirichlet Allocation (Studi Kasus: Pemerintah Kota Malang)
+389,Deteksi Mutasi Kanker Paru pada Citra CT-Scan Menggunakan ResNet-CNN
+390,Eksperimen Penerapan Progressive Disclosure untuk Meningkatkan Pengalaman Pengguna Repository Brawijaya Knowledge Garden
+391,Sistem Pengatur Kecepatan Motor Robot Beroda untuk Mengurangi Selip Menggunakan Metode (judul terpotong di data Anda)
+392,Analisis Sentimen Berbasis Aspek Mengenai Mobil Listrik Menggunakan Bidirectional LSTM dan Non-Negative Matrix Factorization
+393,Desain dan Implementasi Penskala Otomatis AWS EC2 Instance Berbasis Weighted Moving Average dan Metrik Kustom untuk Aplikasi Kiosdeliv/Kiosbeliv
+394,Perancangan Sistem Informasi Web Admin Monitoring Energi Berbasis Dummy Load Internet of Thing untuk Pengambilan Keputusan PT Myeco Teknologi Nusantara
+395,Analisis Sentimen terhadap Program IISMA di Platform X/Twitter Menggunakan TF-IDF dan SVM
+396,Analisis Sentimen Pengguna Jalan Tol Tangerangâ€“Merak Menggunakan NaÃ¯ve Bayes dan Seleksi Fitur Query Expansion Ranking
+397,Evaluasi dan Perbaikan Pengalaman Pengguna Website Pemerintah Kab. Sidenreng Rappang Menggunakan Metode Evaluasi Heuristic
+398,Implementasi Sistem Deteksi Stres Berbasis Machine Learning Berdasarkan Sinyal Photoplethysmogram (PPG) dari Polar Verity Sense
+399,Klasifikasi Emosi Berdasarkan Ekspresi Wajah Menggunakan Support Vector Machine dan Ekstraksi Fitur Local Binary Pattern
+400,Pengembangan Aplikasi Manajemen Persediaan dan Distribusi Barang Butik Kencana Pajajaran Bandung
+401,Implementasi dan Analisa Performansi Protokol AODV dengan Prediction Node Trend dan Static Intersection Node pada Vehicular Ad-Hoc Network
+402,Pembangunan Aplikasi Tur Interaktif Perumahan Balimbingan Permai PT Karya Propertindo Utama Berbasis Virtual Reality
+403,"Sistem Pakar Diagnosis Penyakit Gagal Jantung Kongestif, Penyakit Paru Obstruktif Kronik, dan Asma Berdasarkan Gejala Utama Sesak Kronik Menggunakan Kombinasi K-Nearest Neighbor dan Certainty Factor"
+404,Perancangan User Experience Menggunakan Pendekatan Human-Centered Design untuk Aplikasi Adopsi Hewan
+405,Prediksi Nilai Ekspor Impor Migas dan Non-Migas Indonesia Menggunakan Extreme Learning Machine (ELM)
+406,Perancangan User Experience Modul Dosen pada Aplikasi Bimbingan Akademik Menggunakan Metode Design Thinking
+407,Pengujian Kinerja MQTT Broker Berbasis Kontainer Menggunakan Docker pada Perangkat Raspberry Pi
+408,Rekomendasi Aksi Saham dengan Pendekatan Teknikal pada PT Telekomunikasi Indonesia Tbk (TLKM) Menggunakan Algoritme Learning Vector Quantization (LVQ) 2.1
+409,Pengembangan Jaringan Komunikasi Multipoint LoRa pada Sistem Datalogging Iklim Mikro dengan Simple LoRa Protocol
+410,Evaluasi User Experience Game Raft Menggunakan Metode Game Experience Questionnaire (GEQ)
+411,Prediksi Harga Saham Menggunakan Metode Extreme Learning Machine (ELM) (Studi Kasus: Saham PT Bank Rakyat Indonesia)
+412,Implementasi Mekanisme Low Power Sistem pada Perangkat Digital Compass Menggunakan State Machine
+413,Early Warning Sistem Rambu Pembatas Kecepatan Menggunakan Histogram Oriented Gradient dan Klasifikasi SVM Berbasis Raspberry Pi
+414,Implementasi Routing Statis Menggunakan Media Komunikasi LoRa dan WebSocket untuk Pengiriman Data dari Sensor ke Cloud pada IoT
+415,Aplikasi Pemetaan Ruangan Berbasis Web VR Image 360 pada Gedung FILKOM
+416,Implementasi Sistem Pendeteksi Myocardial Ischemia Menggunakan Metode Support Vector Machine (SVM)
+417,Evaluasi Gameplay pada Game Fall Guys Menggunakan Metode Heuristic Evaluation of Playability (HEP)
+418,Perancangan User Experience Aplikasi E-SAKIP (Elektronik Sistem Akuntabilitas Kinerja Instansi Pemerintah) Menggunakan Metode Human-Centered Design (Studi Kasus: Kabupaten Kepulauan Selayar)
+419,Pengembangan Aplikasi Pengolahan Pertanian Hortikultura Berbasis Web (Studi Kasus: Desa Wonosari Kecamatan Tutur)
+420,Pengembangan Aplikasi Android Rekomendasi Lapangan Tenis di Malang Raya dengan GDSS dan LBS
+421,Perancangan Pengalaman Pengguna Aplikasi Survei Online Berbayar Antar Mahasiswa Berbasis Mobile Menggunakan Metode Design Thinking
+422,Rekomendasi Menu Makanan Berdasarkan Angka Kecukupan Gizi Harian Menggunakan Algoritma Genetika
+423,Hyper Sheets: Aplikasi E-Learning untuk Pembelajaran HTML dan CSS dengan Menerapkan Konsep Gamification Berbasis Web
+424,Pengembangan Permainan Edukasi Berbasis Augmented Reality untuk Pembelajaran Senyawa Hidrokarbon bagi Siswa Sekolah Menengah Atas (SMA)
+425,Klasifikasi Tweets Masyarakat yang Membicarakan Layanan GoFood dan GoRide pada GoJek di Media Sosial Twitter Selama Masa Kenormalan Baru (New Normal) Menggunakan Metode NaÃ¯ve Bayes
+426,Pengembangan Aplikasi UMKM Penjualan Bahan Makanan Organik Siap Antar Berbasis Android
+427,Optimasi Extreme Learning Machine dengan Particle Swarm Optimization untuk Klasifikasi Penyakit Jantung Koroner
+428,Pengembangan Aplikasi Forum Komunitas Sepeda Berbasis Web
+429,Pengembangan Sistem Seleksi dan Monitoring Atlet Shorinji Kempo Kota Malang Berbasis Web
+430,Pengembangan Sistem Informasi Distribusi Budidaya Ikan Lele (Studi Kasus di Kecamatan Karangploso Kabupaten Malang)
+431,Implementasi Known-Plaintext Attack pada Algoritme Grain-128a Berbasis LoRa
+432,Pengembangan Mobile Learning Berbasis Android Menggunakan Metode Mobile-D (Studi Kasus: SD Negeri Wates Kabupaten Kediri)
+433,Pengembangan Aplikasi Pelatihan dan Manajemen Tim Bola Basket SABAC Berbasis Web (Studi Kasus: SMAN 7 Malang)
+434,Rancang Bangun Sistem Pengamatan Ketinggian Air dan pH Air pada Sawah dengan Komunikasi LoRa Menggunakan Metode Time Division Multiple Access (TDMA)
+435,Pengembangan Sistem Berbasis Android sebagai Pengganti Buku Penghubung untuk Memantau Kecerdasan Anak pada RA Al-Baroroh Menggunakan Metode Prototyping
+436,Studi Pengaruh Jumlah Cluster pada Wireless Sensor Network (WSN) Menggunakan Protokol Low Energy Adaptive Clustering Hierarchy (LEACH)
+437,Deteksi Perundungan Siber pada Tweet Berbahasa Indonesia Menggunakan Support Vector Machine dengan Lexicon Based Features
+438,Sistem Prediksi Produksi Udang Vaname Menggunakan Algoritma Multiple Linear Regression (MLR) Kombinasi Gradient Descent (GD) dengan Apache Spark
+439,Pengembangan Sistem Informasi Pengelolaan dan Peramalan Barang Menggunakan Metode Weighted Moving Average di Toko Welfa Sijunjung
+440,Analisis Sentimen Masyarakat terhadap Sistem Pembelajaran Online Selama Pandemi Covid-19 Berdasarkan Twitter Menggunakan Metode NaÃ¯ve Bayes
+441,Evaluasi User Experience pada Gim Clash of Clans Menggunakan Metode UX Curve
+442,Sistem Pakar Deteksi Dini Tingkat Depresi Mahasiswa Menggunakan Metode Fuzzy K-Nearest Neighbor (Studi Kasus: Fakultas Ilmu Komputer Universitas Brawijaya)
+443,Deteksi Serangan Black Hole terhadap Protokol Routing Ad Hoc On-Demand Distance Vector Menggunakan Support Vector Machine
+444,Implementasi Load Balancing pada Cloud Computing dengan Algoritme Improved Weighted Least Connection
+445,Analisis Kinerja Protokol AODV terhadap Serangan Sybil pada Jaringan MANET (Mobile Ad Hoc Network)
+446,Implementasi Progressive Web Application dan Framework CodeIgniter pada Sistem Informasi Lomba Karya Tulis Ilmiah Mahasiswa
+447,Pengembangan Aplikasi Berbasis Android untuk Meningkatkan Kepatuhan Pasien Gagal Jantung dalam Merawat Diri di Rumah
+448,Pengembangan Aplikasi Inventarisasi Barang dan Perhitungan Gaji Berbasis Mobile Web di Kedai Kopipagi Padang
+449,Implementasi Sistem Monitoring Kandang Burung Puyuh Menggunakan Wireless Sensor Network dengan Protokol LoRa
+450,Implementasi Metode K-Nearest Neighbor untuk Penentuan Lokasi Flight Information Display System
+451,Implementasi Hybrid Algoritma Genetika dan Simulated Annealing untuk Optimasi Nutrisi Makanan Atlet Endurance
+452,Pengembangan Aplikasi Pengelolaan Pondok Pesantren Berbasis Web (Studi Kasus: Pondok Pesantren Nurul Islam Mojokerto)
+453,Implementasi Metode GPU Instancing sebagai Solusi Optimasi pada Gim 3D Space Exploration
+454,Deteksi Masker dan Suhu Tubuh untuk Kendali Portal Otomatis Menggunakan CNN sebagai Pencegahan Penularan SARS-CoV-2
+455,Prediksi Penjualan Metal Roof Menggunakan Metode Backpropagation (Studi Kasus: PT Comtech Metalindo Terpadu)
+456,Klasifikasi Tingkat Risiko Hipertensi Menggunakan Metode Modified K-Nearest Neighbor
+457,Analisis Sentimen Tweet COVID-19 Menggunakan Word Embedding dan Metode Long Short-Term Memory (LSTM)
+458,Pengembangan Website Sekolah sebagai Media Penyampaian Nilai Rapor Siswa (Studi Kasus: SD Negeri 1 Gunung Madu)
+459,Implementasi Load Balancing Web Server dengan Metode Weighted Response Time pada Software Defined Network (SDN)
+460,Klasifikasi Artikel Publikasi Berdasarkan Judul pada Jurnal TIK (JTIIK) Universitas Brawijaya Menggunakan Metode Improved K-Nearest Neighbor
+461,Pengembangan Aplikasi Pengelolaan Rekam Medis Obgin Berbasis Web (Studi Kasus: RSUD Kota Malang)
+462,Pengembangan Serious Game Menggunakan DPE Framework untuk Mengasah Kemampuan Berhitung dengan Gestur Tangan
+463,Penentuan Penerima Beasiswa Menggunakan Metode K-Nearest Neighbor dan Weighted Product (Studi Kasus: MTs Al-Ishlah Tembokrejo Muncar)
+464,Perbandingan Pembobotan TF-IDF dan TF-RF terhadap Fitur N-Gram pada Analisis Sentimen
+465,"Pengembangan Sistem Informasi Manajemen Pengelolaan Member Fitness dan Kebutuhan Nutrisi Member serta Pemantauan Perkembangan Usaha Berbasis Website (Studi Kasus: Executive Gym, Kota Cilegon)"
+466,Optimasi Rute Distribusi Logistik pada Bekangdam dengan Algoritma Bee Colony
+467,Pengembangan Aplikasi Pencarian Riwayat Percakapan Customer Care (Studi Kasus: PT Beon Intermedia)
+468,"Pengembangan Sistem Informasi Manajemen Perpustakaan Berbasis Website di SMK Negeri 1 Pujon, Malang"
+469,Optimasi Gizi Bahan Makanan pada Anak-Anak untuk Tumbuh Kembang Menggunakan Algoritma Genetika (Studi Kasus: Dinas Kesehatan Kabupaten Kediri)
+470,Pengembangan Sistem Informasi Manajemen Masjid Al Ghifari Berbasis Web
+471,Pengembangan Sistem Penentuan Gizi dengan Konsultan Gizi Berbasis Website
+472,Penarikan Kesimpulan Karya Tulis Disabilitas Tuli Menggunakan Metode Maximum Marginal Relevance
+473,Pengembangan Aplikasi Manajemen Informasi Konsultasi Menyusui Berbasis Website (Studi Kasus: Mamina Mom & Baby Treatment Malang)
+474,"Pembangunan Sistem Informasi Point of Sale Terintegrasi Berbasis Web (Studi Kasus: MangoSaurus, Taichan.otw, dan RinduCandu)"
+475,Analisis Sentimen pada Ulasan Aplikasi Mobile JKN Menggunakan Metode Maximum Entropy dan Seleksi Fitur Gini Index Text
+476,"Ekstraksi Fitur Color Moments CIEL*a*b*, HSV, dan Local Binary Pattern untuk Klasifikasi Citra Kue Tradisional"
+477,Identifikasi Fertilitas Telur Ayam Kampung Menggunakan Learning Vector Quantization (LVQ) dan Ekstraksi Ciri GLCM
+478,Analisis Perbandingan Algoritma Aegis dan Algoritma Mickey pada Smart Card Menggunakan Java Card
+479,Pengembangan Sistem Penjualan dengan Rekomendasi Kompatibilitas Komponen pada Toko Komputer
+480,Pengembangan Aplikasi Klinik Kecantikan sebagai Pengelola Transaksi Berbasis Android Menggunakan Metode Prototype (Studi Kasus: CV Nana Beautyskin)
+481,Optimasi Kombinasi Bahan Makanan untuk Meningkatkan Imunitas dan Pencegahan Dini Tertular Covid-19 pada Usia Dewasa Muda Menggunakan Algoritma Genetika
+482,Klasifikasi Masa Panen Varietas Unggul Kedelai Menggunakan Support Vector Machine (SVM)
+483,"Pengembangan Lanjut Aplikasi Scoring Iqra Berbasis Android dengan Parameter Pitch, Volume, Rhythm, dan Timbre"
+484,Pengembangan Sistem Penjualan Toko Mebel Berbasis Web (Studi Kasus: Karunia Jaya Damean Mebel Singosari)
+485,Pengenalan Jenis Hama Serangga Menggunakan Convolutional Neural Network dengan Arsitektur MobileNetV2
+486,Segmentasi Citra Makanan Menggunakan Clustering Improved K-Means untuk Estimasi Sisa Makanan
+487,Klasifikasi Kinerja Peternak Unggas Menggunakan Metode LVQ (Studi Kasus: CV Unggas Makmur Perkasa)
+488,Sistem Informasi Manajemen Pendataan Sandang dan Penjualan Online pada Toko Dresscode Berbasis Web Menggunakan Metode Waterfall SDLC
+489,Pengembangan Sistem Manajemen Persediaan Bahan Baku Berbasis Web (Studi Kasus: RM Lalapan Ala Dewi)
+490,Implementasi Ant Colony Optimization untuk Optimasi Rute Distribusi Produk Kebutuhan Pokok dari Toko Sasana Bonafide Mojoroto
+491,Rekomendasi Lagu Berdasarkan Lirik Lagu Menggunakan Metode N-Gram dan Cosine Similarity
+492,Klasifikasi Penyakit Infeksi Saluran Pernapasan Akut (ISPA) dengan Metode Fuzzy K-Nearest Neighbor
+493,Pendekatan Design Thinking dan Human-Centered Design untuk Perancangan Sistem Pengawasan Audit: Penerapan dan Evaluasi Kesuksesan (Magister)
+494,Pengembangan Sistem Manajemen Pesanan dan Pengiriman Barang pada Perusahaan Perdagangan Berbasis Web (Studi Kasus: PT Arista Semesta Alam)
+495,Pengembangan Sistem Informasi E-Ternak Banyuwangi (E-Nak Wangi) Berbasis Android (Studi Kasus: Dinas Pertanian dan Pangan Kabupaten Banyuwangi)
+496,Pembangunan Aplikasi Collocare untuk Pembelajaran Kolokasi Bahasa Inggris Berbasis Android
+497,Perancangan User Experience Aplikasi E-Koperasi Sekolah Berbasis Android Menggunakan Metode Human-Centered Design (HCD)
+498,Sistem Monitoring Daya Listrik Rumah Menggunakan Protokol AMQP
+499,Implementasi Teknik Agregasi Data Menggunakan Cluster Based Algorithm untuk Pengiriman Data Sensor pada Wireless Sensor Network (WSN)
+500,Sistem Informasi Pemantauan Pasien Isolasi Mandiri COVID-19 Berbasis Website (Studi Kasus: Ponkesdes Jeru Turen)
+501,Implementasi Integrasi K-Means dan NaÃ¯ve Bayes dalam Identifikasi Tingkat Risiko Reksa Dana
+502,Perancangan User Experience Aplikasi Pemantau Kesehatan pada Lansia Menggunakan Human-Centered Design
+503,Aplikasi Wisata Virtual Pantai Balekambang dan Watu Leter di Malang Raya dengan Lingkungan Suasana Terintegrasi
+504,Peringkasan Teks Otomatis pada Dokumen Berita Berbahasa Indonesia Menggunakan Maximum Marginal Relevance dengan Improved Sqrt-Cosine Similarity
+505,Analisis Sentimen pada Ulasan Pengguna Aplikasi Mobile JKN Menggunakan Support Vector Machine dan Seleksi Fitur Distinguishing Feature Selector
+506,Perbandingan Kinerja Protokol AODMV dan MPDSR pada Mobile Ad Hoc Network
+507,Implementasi Over-The-Air Update Menggunakan Protokol SSDP untuk Pencarian Perangkat
+508,Pengembangan Modul Informasi Objek Layanan Kesehatan pada Aplikasi Malang Sehat
+509,Sistem Monitoring pH dan Nutrisi pada Tanaman Selada (Lactuca sativa L.) dengan Media Tanam Hidroponik Menggunakan Arduino Mega 2560 R3
+510,Perancangan User Experience Aplikasi Bimbingan Akademik Mahasiswa FILKOM Menggunakan Metode Human-Centered Design (HCD)
+511,Pengembangan Aplikasi Android untuk Latihan Fisik di Masa Pandemi Berdasarkan Cuaca
+512,Rekomendasi Resep Masakan Sehat Berbasis Mobile untuk Meningkatkan Imunitas Tubuh Selama Pandemi
+513,"Sistem Deteksi Kematangan Buah Mangga Berdasarkan Kandungan Gas NH3, C2H5OH, dan VOCs Menggunakan Metode K-Nearest Neighbour (K-NN)"
+514,"Perbandingan Akurasi untuk Deteksi Pintu Berbasis HOG dengan Klasifikasi SVM Menggunakan Kernel Linear, RBF, dan Polinomial pada Raspberry Pi"
+515,Klasifikasi Serangan Distributed Denial-of-Service (DDoS) Menggunakan Metode Data Mining NaÃ¯ve Bayes
+516,Perancangan Pengalaman Pengguna Aplikasi Pencari Partner Lomba Bagi Mahasiswa Berbasis Mobile Menggunakan Metode Design Thinking
+517,"Analisis Kinerja Routing Multi-Copy Dengan Manajemen Buffer Shortest Life First (SHLI), Packet Priority Dan Stationary Relay Node Pada Delay Tolerant Network (DTN)"
+518,Pengembangan Sistem Informasi Manajemen Barbershop Dengan Pendekatan Gamification dan Forward Chaining (Studi Kasus: Goodfellas Barbershop)
+519,Pengembangan Aplikasi Perangkat Bergerak Layanan Berbasis Lokasi Penghubung Sukarelawan Dengan Kegiatan Sukarela
+520,Penerapan Metode Ekstraksi Fitur Local Binary Pattern Histograms pada Proses Pengenalan Wajah untuk Sistem Presensi Otomatis
+521,Pengembangan Sistem Pengelolaan Nilai Kurikulum 2013 Berbasis Web di Madrasah Aliyah Nurul Mujtahidin Ponorogo
+522,Evaluasi User Experience Gim Defense of the Ancients 2 (DotA 2) Menggunakan Metode Flow Framework
+523,Identifikasi Fertilitas Telur Ayam Kampung Menggunakan Metode Learning Vector Quantization (LVQ) dan Ekstraksi GLCM
+524,Sistem Presensi Mahasiswa Berdasarkan Pengenalan Wajah Menggunakan Metode LBP dan K-Nearest Neighbor Berbasis Mini PC
+525,Navigasi Robot Beroda menggunakan Algoritma SVM (Support Vector Machines)
+526,Pembangunan Website Pengelolaan Kegiatan Komunitas Menggunakan Framework CodeIgniter (Studi Kasus: Komunitas Generasi Baru Indonesia Malang)
+527,Perancangan Web Kuliner dengan Menggunakan Pendekatan Pattern Based Requirement
+528,Pengenalan Wajah Menggunakan Ruang Warna HSV dengan Ekstraksi Fitur LBP untuk Presensi Kehadiran Mahasiswa
+529,Analisis Sentimen Mass Rapid Transit Jakarta dengan NaÃ¯ve Bayes Classifier dan Deteksi Target Opini Berbasis Aturan pada Twitter
+530,Ekstraksi Fitur Momen Warna HSV dan Fitur Tekstur Gray Level Co-occurrence Matrix untuk Pengenalan Jenis Jajanan Pasar
+531,Pelatihan Feedforward Neural Network dengan Particle Swarm Optimization dalam Memprediksi Pertumbuhan Penduduk Kota Malang
+532,Analisis Model Jaringan Vehicular Ad Hoc Network dengan Transmisi Two Ray Ground pada Topologi Optimized Link State Routing
+533,Pengembangan Permainan Edukasi Aksara Jawa Berteknologi Augmented Reality
+534,Analisis Sentimen Layanan Astra Honda Motor menggunakan Metode NaÃ¯ve Bayes dan Identifikasi Aspek pada Layanan menggunakan DBSCAN
+535,Klasifikasi Pertanyaan untuk Question Answering System Bahasa Indonesia Menggunakan Support Vector Machine Berdasarkan Taksonomi Li & Roth
+536,Implementasi WebRTC pada Sistem Broadcast Pembelajaran untuk Menampilkan Bahasa Isyarat
+537,Pengembangan Aplikasi Pembelajaran untuk Mendukung Mahasiswa dalam Belajar Pemrograman Java Berbasis Android (Studi Kasus: FILKOM UB)
+538,Penerapan Mekanisme Transmisi Data ECG Berbasis LoRa (Long Range)
+539,Implementasi Paradigma Publish-Subscribe untuk Menjalankan Event-Based Monitoring pada Sistem Pengamatan Kandang Ternak
+540,Pengembangan Kakas Bantu Pemeriksa Kesalahan pada Skenario Use Case dalam Bahasa Indonesia
+541,Pengembangan Sistem Manajemen Proyek Perangkat Lunak Menggunakan Metode Kanban Berbasis Web (Studi Kasus: CV Primavisi Globalindo Surabaya)
+542,Prediksi Pertumbuhan Jumlah Penduduk Kota Malang menggunakan Metode Average-Based Fuzzy Time Series
+543,Pengenalan Jenis Kelamin dan Rentang Umur Berdasarkan Suara Menggunakan Metode Backpropagation Neural Network
+544,Pelatihan Feedforward Neural Network Menggunakan Particle Swarm Optimization untuk Peramalan Harga Saham
+545,Pengembangan Sistem Informasi Manajemen Kepegawaian (Studi Kasus: RSUD DR. ISKAK Tulungagung)
+546,Pengembangan Sistem Informasi Manajemen Klinik Kecantikan dan Umum Berbasis Web (Studi Kasus: Praktik Mandiri Dokter Lina Malang)
+547,Klasifikasi Pengaduan Pelayanan Dispendukcapil Kota Malang Menggunakan Metode NaÃ¯ve Bayes dan Seleksi Fitur Glasgow-II
+548,Implementasi Low Power State Machine pada Sistem Notifikasi Kecelakaan Sepeda Motor
+549,Implementasi Load Balancing Web Server pada Software Defined Networking Menggunakan Metode K-Nearest Neighbor (K-NN)
+550,Pengelompokan Musik Berdasarkan Emosi Menggunakan Metode Transformasi Haar Wavelet
+551,Implementasi Metode FKNN (Fuzzy K-Nearest Neighbor) untuk Diagnosis Penyakit Tanaman Kentang
+552,Pengembangan Sistem Informasi Manajemen Sertifikasi Keahlian di Fakultas Ilmu Komputer Universitas Brawijaya
+553,Implementasi Metode Modified K-Nearest Neighbor untuk Klasifikasi Status Gunung Berapi
+554,Implementasi Metode Linear Discriminant Analysis (LDA) untuk Klasifikasi Pengambilan Mata Kuliah Pilihan
+555,Pengembangan Sistem Informasi Manajemen Penjualan Belimbing dan Olahannya (Studi Kasus: Kelompok Tani Blimbing Artha Mandiri)
+556,Sistem Pendukung Keputusan Menentukan Siswa Berprestasi Menggunakan Metode Weighted Product dan Simple Additive Weighting (Studi Kasus: SMPN 2 Bululawang Kabupaten Malang)
+557,Pengembangan Aplikasi Rekomendasi Kuliner di Kota Malang Berbasis Mood pada Platform Android
+558,Implementasi Metode Complementary Filter pada Pengendali Robot Mobil Menggunakan Gestur Tangan Manusia
+559,Pengembangan Sistem Pengelolaan dan Pendanaan Acara dengan Penerapan Konsep Crowdfunding
+560,Pengembangan Sistem Pencarian Sponsorship dan Partnership Berbasis Web
+561,Rancang Bangun Sistem Penghematan Energi Listrik Menggunakan Komunikasi Bluetooth Low Energy dan WiFi Berbasis Cloud Server Blynk
+562,Implementasi Algoritma Hough Transform pada Object Following Menggunakan AR.Drone Quadcopter
+563,Klasifikasi Emosi pada Komentar YouTube Menggunakan Metode Modified K-Nearest Neighbor (MKNN) dengan BM25 dan Seleksi Fitur Chi-Square
+564,Implementasi untuk Prediksi Jumlah Kedatangan Wisatawan Domestik Pulau Bali Menggunakan Algoritme Performance Improved Holt Winters
+565,Implementasi Komunikasi Multi-Hop Menggunakan Metode Controlled Flooding pada Wireless Sensor Network Berbasis LoRa
+566,Optimasi Kebutuhan Gizi Menggunakan Algoritme Evolution Strategies pada Balita dan Ibu Menyusu
+567,Pengembangan Sistem Informasi Manajemen Laboratorium (Studi Kasus: Laboratorium Mikrobiologi Fakultas Teknologi Pertanian Universitas Andalas Padang)
+568,"Analisis Perbandingan Kinerja Kombinasi Protokol Routing RIP, EIGRP, OSPF, dan IS-IS Menggunakan Metode Redistribusi"
+569,Klasifikasi Emosi Lagu Berdasarkan Lirik pada Teks Berbahasa Indonesia Menggunakan K-Nearest Neighbor dengan Pembobotan WIDF
+570,Pengembangan Sistem Informasi Ticketing untuk Pengadaan Barang dengan Algoritme Analytic Hierarchy Process (AHP) untuk Prioritas Berbasis Web (Studi Kasus: PT Kawasaki Motor Indonesia)
+571,Rancangan Sistem Pendeteksi Pencurian Helm Menggunakan Protokol MQTT dan Bluetooth HC-05 Berbasis Arduino
+572,Navigasi Robot Beroda Berdasarkan Pengenalan Teks untuk Melakukan Pergerakan Menggunakan Metode Optical Character Recognition (OCR)
+573,Sistem Navigasi Waypoint pada Robot Beroda Berdasarkan Global Positioning System dan Filter Kalman
+574,Optimasi Travelling Salesman Problem pada Angkutan Sekolah Menggunakan Algoritme Ant Colony Optimization (Studi Kasus: MI Salafiyah Kasim Blitar)
+575,Implementasi Algoritme SIMON untuk Enkripsi dan Dekripsi Berbasis QR Code
+576,Perancangan Aplikasi Asistensi Skripsi Mahasiswa Berbasis Progressive Web App dengan Metode Prototyping
+577,Klasifikasi Risiko Human Papillomavirus Menggunakan Metode NaÃ¯ve Bayes dan Seleksi Fitur Relief
+578,Deteksi Pergerakan Kepala Berdasarkan Analisis Deteksi Tepi Wajah Berbasis Raspberry Pi untuk Implementasi Pemilihan Menu Display
+579,Pengembangan Aplikasi Android Rekomendasi Gym di Malang dengan Group Decision Support System dan Location Based Service
+580,Identifikasi Jenis Attention Deficit Hyperactivity Disorder pada Anak Menggunakan Learning Vector Quantization dengan Seleksi Fitur Menggunakan Algoritme Genetik
+581,Temu Kembali Informasi Berita Berbahasa Indonesia Menggunakan Metode BM25F
+582,Pembangunan Sistem Manajemen Proyek Berbasis Web (Studi Kasus: PT Mitra Inti Cemerlang)
+583,Prediksi Persentase Penyelesaian Permohonan Hak Milik Menggunakan Metode Support Vector Regression (SVR)
+584,Implementasi Sistem Pendeteksi Premature Ventricular Contraction (PVC) Aritmia
+585,Pengembangan Sistem Manajemen Data Siswa Sekolah Dasar Berbasis Web (Studi Kasus: SDN Wadungasri Sidoarjo)
+586,Analisis Sentimen Ulasan Kedai Kopi Menggunakan Metode NaÃ¯ve Bayes dengan Seleksi Fitur Algoritme Genetika
+587,Pengembangan Media Pembelajaran Holografis (Studi Kasus: Bab Indera Pendengaran Manusia)
+588,Implementasi Container Live Migration Antar-Cloud Provider Menggunakan Podman dan CRIU
+589,Pengembangan Sistem Deteksi Code Smell God Class dan Brain Class
+590,Implementasi Video Conference dengan File Sharing Menggunakan WebRTC
+591,Temu Kembali Informasi Berita Olahraga Berbahasa Indonesia dengan Seleksi Fitur Term Frequency dan Metode BM25
+592,Pengembangan Sistem Monitoring Penyandang Masalah Kesejahteraan Sosial Berbasis Web (Studi Kasus: Dinas Sosial Kota Malang)
+593,Analisis Pengujian Sistem Rakoon POS Berdasarkan Teori Kualitas McCall
+594,Sistem Pendeteksi Kualitas Tanah Tanaman Kedelai Menggunakan Metode K-Nearest Neighbor (KNN) dengan Arduino Nano
+595,Sistem Pengendalian Volume Air pada Bilik Bungker Tambak Produksi Garam Otomatis Berbasis Arduino Mega Menggunakan Model Fuzzy Takagi-Sugeno
+596,"Sistem Pendeteksi Dehidrasi Berdasarkan Warna dan Kadar Amonia pada Urine, Detak Jantung dan Pernapasan Berbasis Arduino dengan Metode K-Nearest Neighbor"
+597,Pengembangan Aplikasi Forum Komunitas Lovebird Berbasis Android
+598,Pengembangan Sistem Pengelolaan dan Monitoring Perjalanan Dinas (Studi Kasus: SMK Canda Bhirawa Pare)
+599,Pengembangan Sistem Konsultasi dan Pencarian Pengacara Berbasis Website
+600,Implementasi Antarmuka Komunikasi Berbasis Long Range pada IoT Middleware untuk Mendukung Network Interoperability
+601,"Rancang Bangun Sistem Informasi Manufaktur SepatuBordir.ID Malang Modul: Produksi, Logistik dan Pembelian"
+602,Pengembangan Sistem Manajemen Inventaris Laboratorium Rumah Sakit Berbasis Web (Studi Kasus: Laboratorium RSJ Prof. Dr. Soerojo Magelang)
+603,Klasifikasi Risiko Hipertensi Menggunakan Fuzzy K-Nearest Neighbor
+604,Klasifikasi Severity Bug Menggunakan Support Vector Machine dan Oversampling SMOTE-NC
+605,Penerapan Algoritma Decision Tree C4.5 untuk Deteksi Fraud pada Kartu Kredit dan Oversampling Synthetic Minority Technique (SMOTE)
+606,Sistem Biometrik Gerakan Tanda Tangan Menggunakan Sensor MPU6050 dengan Metode Backpropagation
+607,Analisis Perbandingan Load Balancing Berbasis Algoritma Never Queue dan Destination Hashing pada IPv6
+608,Prediksi Laju Pertumbuhan Penduduk Menggunakan Metode Support Vector Regression (Studi Kasus: Kota Malang)
+609,Klasifikasi Penyimpangan Tumbuh Kembang Anak Menggunakan Algoritme C5.0
+610,Pengembangan Aplikasi Reado: Aplikasi Pembelajaran Bahasa Inggris Bagi Anak pada Kegiatan Sosial Komunitas Katalis Pendidikan dengan Metode Design Sprint
+611,Sistem Pembeda Daging Sapi dan Daging Babi Berdasarkan Warna dan Kadar Amonia Menggunakan Metode Jaringan Syaraf Tiruan Berbasis Android
+612,Penentuan Kelayakan Debitur Menggunakan Metode Decision Tree C4.5 dan ADASYN
+613,Penerapan Support Vector Regression dan Particle Swarm Optimization untuk Prediksi Jumlah Kunjungan Wisatawan Mancanegara ke Daerah Istimewa Yogyakarta
+614,Implementasi Sistem Pendeteksi Serangan SQL Injection Dengan Menggunakan Algoritme K-Nearest Neighbor
+615,Implementasi Kombinasi Algoritme Self-Organizing Map dan Fuzzy C-Means untuk Pengelompokan Performa Belajar Siswa pada Media Pembelajaran Digital
+616,Pengembangan Sistem Manajemen Layanan Pernikahan Berbasis Web (Studi Kasus: KUA Dawarblandong - Mojokerto)
+617,Prediksi Persentase Penyelesaian Permohonan Hak Milik Menggunakan Metode Fuzzy Time Series
+618,Rancang Bangun Aplikasi Pendukung untuk Observasi Kelas Berbasis Mobile
+619,Evaluasi dan Perbaikan User Experience Menggunakan User Experience Questionnaire (UEQ) dan Heuristic Evaluation (HE) pada Produk Gift Card Tiket.com
+620,Kinerja Protokol Distance Routing Effect Algorithm for Mobility (DREAM) Terhadap Serangan Wormhole pada Mobile Ad-hoc Network (MANET)
+621,Analisis Performansi Routing Protokol AODV dan Greedy Perimeter Coordinator Routing (GPCR) Terhadap Data Collision pada Vehicular Ad-Hoc Network (VANET)
+622,Implementasi Wireless Sensor Network untuk Mendeteksi Gas Amonia pada Kandang Ayam Menggunakan Modul WiFi ESP8266
+623,Pembangunan Sistem Marketplace pada Konveksi Berbasis Web (Studi Kasus Konveksi Nine-Clothing dan The Rop)
+624,Implementasi Cluster Web Server Dinamis Berbasis Operating System-Level Virtualization Menggunakan Docker Swarm
+625,Peringkasan Artikel Berbahasa Indonesia Menggunakan TextRank dengan Pembobotan BM25
+626,Penerapan Filter Mahony pada Tracking Pergerakan Orientasi dan Posisi Kepala Berskala Ruang
+627,Analisis Kinerja Mekanisme Routing Flooding dan Convergecast pada Wireless Sensor Network
+628,Implementasi Fault Tolerant System Menggunakan Metode Self-Purging Redundancy pada Sistem Pendeteksi Kebakaran
+629,Pengembangan Sistem Pengelolaan Berita Berbasis Web Pada Kanal Berita Online (Studi Kasus: Kanal24)
+630,Pencarian Terjemahan Hadits Shahih Muslim Menggunakan Metode BM-25
+631,Pengembangan Sistem Informasi Geografis untuk Produksi Kopi se-Malang Raya
+632,Deteksi Serangan Wormhole pada Protokol Routing DSDV menggunakan Metode RTT-TC pada Jaringan Mobile Ad Hoc Network (MANET)
+633,Implementasi Metode Haar Wavelet untuk Penentuan Mutu pada Citra Digital Jeruk Keprok (Citrus reticulata blanco)
+634,Pengembangan Aplikasi Pendeteksi Kantuk Pada Pengendara Kendaraan Bermotor dengan Menggunakan Sensor Detak Jantung Pada Smartwatch
+635,Pengembangan Sistem Aplikasi Manajemen Proyek Menggunakan Kanban Framework
+636,Penerapan Kontrol Berbasis Suara Pada Game Simulasi Pesawat Tempur Menggunakan IBM Watson
+637,Pengembangan Aplikasi Wedding.co Berbasis Web (Studi Kasus: Kota Malang)
+638,Pengembangan Aplikasi Mobile Learning Bahasa Jawa (Jawapp) Berbasis Android dengan Metode Prototyping
+639,Pengembangan Sistem Informasi Manajemen Peternakan Burung Lovebird Berbasis Web
+640,Pengembangan Sistem Informasi Akademik Sekolah dan Asrama (Studi Kasus: SMA Sulthon Aulia Boarding School)
+641,Pembangunan Website Manajemen Persuratan pada Balai Pemasyarakatan Klas 1 Malang Menggunakan Metode Prototyping
+642,Implementasi Algoritme Enkripsi Homomorphic SchmidtTakagi Versi 2 pada Sistem E-Voting
+643,Penerapan Metode Extreme Learning Machine Untuk Prediksi Konsumsi Batubara Sektor Pembangkit Listrik Tenaga Uap
+644,Pengembangan Sistem Pencatatan Pelanggaran Mahasiswa (Studi Kasus: Fakultas Ilmu Komputer Universitas Brawijaya)
+645,Pengembangan Aplikasi untuk Pembelajaran Keterampilan Menulis Al-Qurâ€™an dengan Pendekatan Gamification
+646,Evaluasi Pengalaman Pengguna Pada E-Commerce Sociolla.com Menggunakan Usability Testing dan User Experience Questionnaire (UEQ)
+647,Penerapan Backpropagation ANN dalam Pengenalan Gesture Pukulan Tenis Menggunakan Gear VR Controller pada Unity Game Engine
+648,Peramalan Hasil Panen Kelapa Sawit Menggunakan Metode Multifactors High Order Fuzzy Time Series yang Dioptimasi dengan K-Means
+649,Klasifikasi Citra Kue Tradisional Indonesia Berdasarkan Ekstraksi Fitur Warna RGB Color Moment Menggunakan K-Nearest Neighbor
+650,Klasifikasi Tweet Berbahasa Indonesia Berisi Ujaran Kebencian Menggunakan Metode Improved K-Nearest Neighbor dengan Pembobotan BM25F
+651,Perhitungan Kecepatan Kendaraan Secara Otomatis Menggunakan Metode Frame Difference Berbasis Raspberry Pi
+652,Pengembangan Sistem Informasi Kredit Prestasi Berbasis Web (Studi Kasus: Fakultas Ekonomi dan Bisnis Universitas Brawijaya)
+653,Sistem Pengukur Kesegaran Daging Sapi Menggunakan Metode K-Nearest Neighbor (K-NN) dengan Fitur Penambahan Data Latih Berbasis EEPROM
+654,Pengembangan Lanjut Aplikasi Entertaiment Terminal Berbasis Head Movement Control System pada Perangkat iOS
+655,"Studi Komparasi Kinerja dari Adaptive Routing Protocol OSPFv3, RIPng, EIGRP IPv6, dan IS-IS pada Jaringan IPv6"
+656,Automatic Speech Recognition Bahasa Indonesia Menggunakan Single Direction Gated Recurrent Unit
+657,Klasifikasi Kelas Kata (Part-Of-Speech Tagging) untuk Bahasa Madura Menggunakan Algoritme Viterbi
+658,Rekayasa Traffic Jaringan pada Protokol Destination Sequenced Distance Vector (DSDV) Berdasarkan Penggunaan Energi dalam MANET
+659,Pengembangan Aplikasi Perangkat Bergerak Penyebaran Informasi Kebutuhan Darah Darurat Kepada Pendonor Terdekat Menggunakan Push Notification
+660,Pengembangan Gateway LoRa-MQTT untuk Transmisi Data Dua Arah Antara Wireless Sensor Network dan Cloud Server
+661,Rancang Bangun Sistem Klasifikasi Kemurnian Susu Sapi dengan Menggunakan Metode Naive Bayes
+662,Implementasi Autentikasi pada Protokol CoAP Menggunakan Feige-Fiat-Shamir Identification Scheme
+663,Deteksi Pergerakan Kepala Menggunakan Metode Perbandingan Jarak Facial Landmark
+664,Pengembangan Sistem Informasi Manajemen Produksi Telur PT. Vega Nusa Argita Berbasis Web
+665,Klasifikasi Kategori Buku Ilmu Agama Islam Menggunakan Metode Multinomial Naive Bayes dan Seleksi Fitur Information Gain
+666,Pengembangan Sistem Virtual Tourism Bangunan Cagar Budaya dengan Memanfaatkan Citra Google Street View (Studi Kasus: Borobudur)
+667,Pengembangan Sistem Manajemen Pendaftaran Lomba Tingkat Pendidikan Menengah dan Tinggi
+668,Pengembangan Aplikasi Perangkat Bergerak Penjemputan Sedekah Barang Bekas di Kota Malang Berbasis Geolokasi dan Algoritme Nearest Neighbor (Studi Kasus: Yayasan Rumah Singgah Mualaf Malang)
+669,Seleksi Fitur dengan Information Gain pada Identifikasi Jenis Attention Deficit Hyperactivity Disorder Menggunakan Metode Modified K-Nearest Neighbor
+670,Evaluasi Gameplay Auto Chess Mobile Game Menggunakan Mechanic Dynamic Aesthetic Framework
+671,Sistem Pemantauan Detak Jantung dan Suhu Tubuh Menggunakan Protokol Komunikasi MQTT
+672,Penerapan Jaringan Saraf Tiruan untuk Bantuan Pengereman Pemain pada Gim Balapan
+673,Kontrol Robot Manipulator Berdasarkan Pergerakan Lengan Manusia Menggunakan Electromyography
+674,Perbandingan Kinerja Protokol Routing HSR dan DSDV pada Mobile Ad-Hoc Network (MANET)
+675,Pengembangan Sistem Informasi Manajemen Service Motor pada Bengkel Honda Putra Jaya Malang
+676,Segmentasi Pembuluh Darah pada Citra Retina Menggunakan Ciri Multi-Scale Line Strength
+677,Sistem Kendali Kecepatan Robot Beroda Pada Jalan Menanjak dan Menurun Menggunakan Metode Proportional Integral Derivative
+678,Analisis Sentimen Kepuasan Pengguna Pada Ulasan Aplikasi Marketplace Menggunakan Metode BM25F dan Neighbor-Weighted K-Nearest Neighbor
+679,Pengembangan Aplikasi Pencarian Pembantu Rumah Tangga Berbasis Android
+680,Pengembangan Game â€œDays with Suroboyo Busâ€ Sebagai Media Pengenalan Transportasi Suroboyo Bus
+681,Prediksi Harga Emas Dengan Menggunakan Metode Average-Based Fuzzy Time Series
+682,Implementasi MQTT Broker dengan Kemampuan Auto Scaling pada Internet of Things
+683,Sistem Penghitung Stroberi Matang di Kebun Berdasarkan Hue dan Saturation Menggunakan Algoritme Watershed Berbasis Raspberry Pi
+684,Klasifikasi Ulasan Palsu Menggunakan MDLText dengan Seleksi Fitur IG dan SMOTE
+685,Pengembangan Aplikasi Mobile Pencatat Hasil Lomba Tembak Reaksi Menggunakan Stop Plate Sensor Getar Berbasis Arduino
+686,"Sistem Penghitung Jeruk Matang pada Kebun Berdasarkan Hue, Saturation dan Chrominance-Red Menggunakan Algoritme Watershed Berbasis Raspberry Pi"
+687,Pengembangan Perangkat Lunak Pendampingan Mahasiswa Disabilitas (Studi Kasus: Pusat Studi Layanan Disabilitas Universitas Brawijaya)
+688,Pemilihan Fitur Dengan Information Gain Untuk Klasifikasi Penyakit Gagal Ginjal Menggunakan Metode Modified K-Nearest Neighbor (MKNN)
+689,Pengembangan Sistem Penjualan Koperasi POM AU Lanud Iswahjudi Magetan
+690,Rancang Bangun Sistem Informasi Manajemen Proyek Kolaborasi Kerja Berbasis Mobile (Studi Kasus: Debox Indonesia)
+691,Pengembangan Aplikasi Sistem Informasi Manajemen Laboratorium Teknik Sumberdaya Alam dan Mineral (TSAL) Fakultas Teknologi Pertanian Universitas Brawijaya
+692,Implementasi Pemilihan Master Berdasarkan Kapasitas Energi Menggunakan Metode Bully Leader Election pada JSN Berbasis LoRa
+693,Implementasi Time Division Duplex (TDD) pada Bluetooth Low Energy (BLE) dan Wi-Fi untuk Penjadwalan pada Sistem Monitoring Tanaman
+694,Pengembangan Aplikasi Pelatihan Pendamping Pusat Studi dan Layanan Disabilitas Universitas Brawijaya (PSLD UB) Berbasis Android
+695,Pengembangan Permainan Edukasi Chemistry Fusion Pada Perangkat Bergerak Menggunakan Metode Iterative and Rapid Prototyping
+696,Klasifikasi Hoaks Kesehatan di Media Sosial Menggunakan Support Vector Machine
+697,Optimasi Multiple Travelling Salesman Problem (M-TSP) Pada Penentuan Rute Angkutan Sekolah Menggunakan Algoritme Particle Swarm Optimization (PSO)
+698,Penerapan Algoritme Nearest Centroid Neighbor Classifier Based NN K Local Means Using Harmonic Mean Distance (LMKHNCN) untuk Klasifikasi Hasil Kinerja Pegawai Negeri Sipil
+699,Rekomendasi Wisata Pantai di Sekitar Malang Berbasis Android dengan Group Decision Support System dan Location Based Service
+700,Implementasi Algoritme ASCON dalam Proses Enkripsi-Autentikasi Pengiriman Data Publish-Subscribe pada Protokol MQTT Menggunakan Raspberry Pi
+701,Implementasi Routing Static pada Wireless Sensor Network Menggunakan Modul Komunikasi LoRa
+702,"Pengembangan Sistem Aplikasi Manajemen Transaksi Pembelian, Penjualan dan Produksi (Studi Kasus: PT ABADI ARIO SEKAWAN)"
+703,Prediksi Penjualan Seblak Menggunakan Algoritme Extreme Learning Machine (ELM) di Seblak Malabar
+704,Sistem Tingkat Kematangan pada Tapai Singkong Berdasarkan Data Sensor pH dan Kadar Alkohol Berbasis Embedded System
+705,Klasifikasi Arah Gerak Mata Diagonal Mata dan Normalisasi Sinyal Electrooculography dengan Metode Diferensiasi
+706,Sistem Kontrol Kecepatan Motor Berdasarkan Enam Arah Pergerakan Kepala Menggunakan Facial Landmark Mata
+707,Rancang Bangun Sistem Pengaturan Kecepatan Otomatis Jumlah Tetesan Infus Pada Pasien Berdasarkan Uji Linieritas
+708,Pengembangan Aplikasi Android Rekomendasi Lapangan Badminton di Kota Malang dengan Group Decision Support System (GDSS) dan Location Based Service (LBS)
+709,Implementasi Metode Extreme Learning Machine (ELM) untuk Memprediksi Jumlah Debit Air yang Layak Didistribusi (Studi Kasus: PDAM Kabupaten Gowa Makassar)
+710,Pengembangan Sistem Informasi Perawatan Luka di Praktik Mandiri Pedis Care Malang Berbasis Web
+711,Implementasi Sistem Tracking Posisi Ambulans pada Smart Dispatcher Menggunakan Metode Komunikasi Publish/Subscribe
+712,Pengembangan Sistem Untuk Memonitor Aktivitas Media Sosial Berbasis Web (Studi Kasus Media Sosial Twitter Calon Legislatif Pada Pemilihan Legislatif 2019)
+713,Pengembangan Infrastruktur Analisis Data Heart Rate Berbasis Microservices Menggunakan Kubernetes
+714,Implementasi Protokol LoRa pada Akuisisi Data Sensor Perikanan Menggunakan Drone Agent sebagai Node Perantara
+715,Pengenalan Citra Jajanan Pasar Berdasarkan Ekstraksi Ciri Warna HSV dan Ekstraksi Ciri Full Neighbor Local Binary Pattern
+716,Implementasi Algoritme K-Nearest Neighbor untuk Klasifikasi Deteksi Penyakit pada Anjing
+717,Pengembangan Sistem Pencarian Rekan Kerja dalam Praktik Kerja Lapangan dan Kompetisi di Lingkungan Universitas Brawijaya
+718,Implementasi Mekanisme Publish-Subscribe pada Pemantauan Kehadiran Beacon Menggunakan Protokol Bluetooth Low Energy
+719,Klasifikasi Aktivitas Manusia Menggunakan Algoritme Decision Tree C4.5 dan Information Gain untuk Seleksi Fitur
+720,Evaluasi Usability Menggunakan Metode System Usability Scale (SUS) dan Discovery Prototyping pada Aplikasi PLN Mobile (Studi Kasus PT. PLN)
+721,Analisis Sentimen pada Opini Konsumen Menggunakan Metode Naive Bayes Dengan Seleksi Fitur Pearson Correlation Coefficient
+722,Pengoptimalan Lampu Lalu Lintas Menggunakan Metode NaÃ¯ve Bayes Classifier
+723,Pengembangan Sistem Manajemen Penjadwalan Les Privat Berbasis Web (Studi Kasus: Naoyuki Academic Center)
+724,Pengembangan Aplikasi Manajemen Proyek Perangkat Lunak Menggunakan Scrum
+725,Sistem Pengontrol Presentasi Menggunakan Pengenalan Gestur Tangan Berbasis Fitur pada Contour Dengan Metode Klasifikasi Support Vector Machine
+726,Sistem Rekomendasi Lapangan Futsal Berbasis Android dengan GDSS dan LBS
+727,"Rancang Bangun Sistem Pemantau Suhu dan Kelembaban pada Gudang Penyimpanan PR. ALFI PUTRA Trenggalek dengan LoRa, Metode CSMA/CA, dan Aplikasi Telegram"
+728,Prediksi Pertumbuhan Penduduk di Kota Malang Menggunakan Metode Extreme Learning Machine (ELM)
+729,Klasifikasi Jurusan Siswa Menggunakan K-Nearest Neighbor dan Optimasi dengan Algoritme Genetika (Studi Kasus: SMAN 1 Wringinanom Gresik)
+730,Pengembangan Aplikasi Sistem Informasi Pada Bengkel Motor Berbasis Website (Studi Kasus: Bengkel UD. Talok Jaya Motor)
+731,Implementasi Socket Programming untuk Mengatasi Drop Paket Datagram pada Jaringan IPv6
+732,Implementasi Data Mirroring Pada Metode Hot Standby Redundancy Berbasis Protokol I2C dan Arduino UNO
+733,Klasifikasi Jenis Terumbu Karang Memanfaatkan Ekstraksi Fitur GLCM Circular dan Radial Co-Occurrence Matrix
+734,Penerapan Ekstraksi Ciri Local Binary Pattern pada Pengenalan Karakter Kode Peti Kemas
+735,Sistem Pemantauan Daya pada Wireless Sensor Network Menggunakan Algoritma Priority Scheduling
+736,Pembangunan Sistem Aplikasi Kolaborasi Peneliti Berbasis Website Menggunakan Metode Rapid Application Development
+737,Prediksi Jumlah Kunjungan Wisatawan Mancanegara pada Negara Singapura Menggunakan Algoritme Extreme Learning Machine
+738,Bray-Curtis Distance untuk Pencarian Resep Kue Tradisional Berdasarkan Ketersediaan Bahan Makanan
+739,Peramalan Indeks Harga Konsumen Indonesia Menggunakan Metode Jaringan Syaraf Tiruan Backpropagation
+740,Prakiraan Penggunaan Volume Air PDAM Kota Malang Menggunakan Support Vector Regression dengan Ant Colony Optimization
+741,Diagnosis Penyakit Mata Menggunakan Metode Improved K-Nearest Neighbor
+742,Rancang Bangun Sistem Klasifikasi Rasa Permen Karet Berdasarkan Warna Menggunakan Metode K-Nearest Neighbor (KNN)
+743,Implementasi Sistem Otomasi Takaran Biji Kopi Pada Tempat Penyimpanan di Mesin Penggiling Kopi
+744,Pengembangan Sistem Informasi Administrasi Keuangan Sekolah (Studi Kasus: MTs Yanuris 1 Linggapura)
+745,Estimasi Volume dan Berat Buah Belimbing Menggunakan Metode Cakram dan Regresi Linear Berbasis Kamera pada Raspberry Pi
+746,Pengembangan Non-Player Character untuk 3D Kart Racing Game Menggunakan Decision Tree
+747,Pengembangan Aplikasi Forum Diskusi E-Learning untuk Programmer Pada Mata Pelajaran RPL Menggunakan Pendekatan Gamification (Studi Kasus: SMKN 5 Malang)
+748,Pengembangan Sistem Point of Sales Berbasis Web (Studi Kasus: Sedudam CafÃ©)
+749,Ekstraksi Topik Dokumen Berita Menggunakan Term-Cluster Weighting dan Clustering Large Application (CLARA)
+750,Deteksi Pergerakan dan Kedipan Mata pada Pemilihan Menu Display Menggunakan Centroid Analysis Berdasarkan Metode Facial Landmark
+751,Pengembangan Sistem Monitoring Kanal Air Sebagai Sarana Penanggulangan Banjir
+752,Evaluasi Gameplay SimCity Mobile Game Menggunakan Mechanic Dynamic Aesthetic Framework
+753,"Analisis Perbandingan Kinerja Protokol Routing OSPF, RIP, EIGRP, dan IS-IS"
+754,Pengelompokan Daerah Berpotensi Transmigrasi Menggunakan Metode Improved K-Means (Studi Kasus: Kabupaten Malang)
+755,Pengembangan Aplikasi Pembayaran Tagihan Listrik Berbasis Web (Studi Kasus: Griya Bayar Respon)
+756,Implementasi Konsep Context Awareness Pada Aplikasi Pengingat Ibadah Sunnah di Platform Android
+757,"Penerapan Design, Dynamic, Experience (DDE) Framework Pada Perancangan Gim Bermain Peran Karma"
+758,Implementasi Low Power Pada Sensor Node Dengan Protokol Komunikasi Zigbee
+759,Implementasi Algoritme WLRU dalam Meningkatkan Scalability pada Software Defined Network
+760,Rekomendasi Produk UMKM Kabupaten Malang Menggunakan Metode Analytical Hierarchy Process (AHP) dan Simple Additive Weighting (SAW) (Studi Kasus: Rumah Kreatif BUMN Telkom Kabupaten Malang)
+761,Prediksi Price Earning Ratio Saham Menggunakan Algoritme Kernel Extreme Learning Machine (Studi Kasus: PT Telkom)
+762,Pengembangan Aplikasi Perangkat Bergerak Penghubung Pengelola Perkemahan dengan Wisatawan Berbasis Android (Studi Kasus: Perkemahan Bedengan)
+763,Perbandingan Kinerja Protokol ZRP (Zone Routing Protocol) dan HWMP (Hybrid Wireless Mesh Protocol) Pada MANET (Mobile Ad Hoc Network)
+764,"Color Moments CIELab, HSV, dan Ekstraksi Fitur Local Binary Pattern untuk Klasifikasi Citra Makanan Tradisional*"
+765,Pembangunan Kakas Bantu Perhitungan Nilai Testability Berdasarkan Rancangan Perangkat Lunak
+766,Penerapan Latent Dirichlet Allocation (LDA) dengan TF-IDF untuk Ekstraksi Aspek pada E-Commerce
+767,Klasifikasi Terumbu Karang Memanfaatkan Ekstraksi Fitur Tekstur Full Neighbor Local Binary Pattern
+768,Implementasi Low Power System Pada Protokol Universal Plug and Play (UPnP) Pada Sensor dan Aktuator Untuk Otomasi Lampu
+769,Implementsi Saving Energy Protokol Dynamic Source Routing (DSR) pada Mobile Ad Hoc Network (MANET) dengan Metode Sleep Mode
+770,Implementasi Histogram of Oriented Gradients dengan Support Vector Machine dalam Rancang Bangun Tempat Sampah Kantor Otomatis
+771,Deteksi Pergerakan Arah Mata Menggunakan Convolution Neural Network Berdasarkan Facial Landmark
+772,Pengembangan Gateway untuk Menghubungkan Jaringan IoT (Internet of Things) dan Jaringan Blockchain
+773,Sistem Tertanam Pendeteksi Kondisi Ideal Fermentasi Susu Kefir Berdasarkan Kadar Alkohol dan pH Menggunakan Metode Naive Bayes
+774,Sistem Monitoring Lingkungan Rumah Cerdas Berbasis Fog Computing dan NRF24L01
+775,Klasifikasi Review Produk Kecantikan Pada Aplikasi Sociolla Menggunakan Algoritme Modified K-Nearest Neighbor (MKNN) dengan Pembobotan BM25
+776,Pengembangan Sistem Informasi Pengelolaan Persediaan Barang Dengan ReactJS dan React Native Menggunakan Prototype
+777,Pengembangan Sistem Rekognisi Rambu Kecepatan Menggunakan Circle Hough Transform dan Convolutional Neural Network
+778,Pengembangan Sistem Informasi Manajemen Dinda Salon di Kota Malang Berbasis Website
+779,Implementasi N-Modular Redundancy Fault Tolerant System Pada Permodelan Automatic Train Protection
+780,Analisis Sentimen Masyarakat terhadap Uji Coba LRT Jakarta Menggunakan Improved K-Nearest Neighbor dan Information Gain
+781,Implementasi Sistem Transmisi Data Sensor Healthcare Berbasis Zigbee dengan Protokol AODV (Ad-Hoc On Demand Distance Vector)
+782,Object Following Robot Berbasis Pembacaan Jarak Menggunakan Metode PID Controller
+783,Pengembangan Gim Edukasi Mengetik Menggunakan Metode Touch-Typing Untuk Meningkatkan Kecepatan Mengetik
+784,Diagnosis Penyakit pada Anjing Menggunakan Metode PROMETHEE
+785,Pengembangan Aplikasi Informasi dan Pencarian Pura Berdasarkan Lokasi Terdekat di Kota Malang Berbasis Android
+786,Klasifikasi Stres Dalam Aktivitas Kerja Kantoran Menggunakan Algoritme Extreme Learning Machine dan Seleksi Fitur One-way ANOVA F-test
+787,Pembangunan Asset Management System Berbasis Mobile Dengan Backend Service Firebase (Studi Kasus: Perum LKBN Antara)
+788,Implementasi Algoritme SPECK pada Fuzzy Keyword Search dalam Network Storage
+789,Pengembangan Gim Permainan Edukasi Mengenai Virus Menggunakan Teknologi Augmented Reality
+790,Pengaruh Energi Terhadap Pengiriman Data Pada Protokol Fisheye State Routing (FSR) Dalam Mobile Ad Hoc Network (MANET)
+791,Pengembangan Sistem Aplikasi Penilaian Sasaran Kinerja Dosen Pada Unit Kepegawaian
+792,Prediksi Jumlah Pengunjung Wisata di Kota Kediri Menggunakan Metode Backpropagation
+793,Pengembangan Aplikasi Monitoring Kesehatan Ibu Hamil dan Anak Terintegrasi
+794,Pembangkitan Pohon Keputusan dengan Metode Genetic Programming pada Kasus Penentuan Penderita Diabetes Melitus
+795,Pemanfaatan Ciri Gray Level Co-occurrence Matrix (GLCM) untuk Deteksi Melasma pada Citra Wajah
+796,"Kinerja Antar Protokol EIGRP, IS-IS, dan OSPF dengan Metode Route Redistribution Menggunakan GNS3"
+797,Implementation of Location Aided Routing (LAR) Protocol using MANET in Post-disaster Location
+798,Pengembangan Aplikasi Perangkat Bergerak Berbasis Lokasi Untuk Perencanaan Perjalanan Wisata Blitar Berdasarkan Rute Terpendek
+799,Penentuan Model Lajur pada Self-Driving Car Menggunakan Hough Transform dan Kuantisasi Warna K-Means
+800,Pengembangan Aplikasi Daily Quest untuk Menangani Kemalasan Pada Anak Menggunakan Platform Android
+801,Pengembangan Aplikasi Augmented Reality Untuk Memadukan Baju Kampanye (Studi Kasus: Calon Anggota DPRD Kabupaten Nganjuk)
+802,Pengembangan Aplikasi E-Commerce Menggunakan Payment Gateway Midtrans
+803,Pengembangan Aplikasi Rekomendasi Produk Terbaik Pada Marketplace Bukalapak Bagi Dropshipper dan Reseller Menggunakan AHP-TOPSIS
+804,Penggunaan Fungsi Aktivasi Linier dan Logaritmic Normalization Pada Metode Backpropagation Untuk Peramalan Luas Kebakaran Hutan
+805,Pengembangan Aplikasi Mobile Pendeteksi Penyakit Pada Tanaman Cabai Menggunakan Teknologi Clarifai
+806,Monitoring Penggunaan Daya Listrik Menggunakan Protokol MQTT Berbasis Web
+807,Pembangunan Sistem Informasi Pelayanan Laundry Pada RSI Malang â€œUNISMAâ€ Berbasis Web
+808,Pengembangan Sistem Manajemen dan Pemesanan Jasa Pekerja Rumah Tangga Berbasis Web (Studi Kasus: CV. Sitiari)
+809,Sistem Pendukung Keputusan Pemilihan Konsumsi Ikan Air Laut Untuk Memenuhi Gizi Anak Menggunakan Metode AHP-GA
+810,Aplikasi Jaringan Syaraf Tiruan Resilient Backpropagation Pada Prediksi Magnitudo dan Lokasi Gempa Bumi
+811,Pengembangan Sistem Marketplace Tanah dan Property Berbasis Web dengan Pendekatan Rapid Application Development (RAD)
+812,Optimasi Penentuan Centroid pada Algoritme K-Means Menggunakan Algoritme Pillar (Studi Kasus: PMKS di Provinsi Jawa Timur)
+813,Pengembangan Sistem Informasi Manajemen Ternak Burung Kenari Berbasis Web
+814,"Pengembangan Aplikasi Perangkat Bergerak Jadwal Olahraga Outdoor Berdasarkan Waktu dan Kondisi Cuaca Menggunakan LBS, Dark Sky API, dan Android Alarm Manager"
+815,Procedural Content Generation Untuk Perancangan Karakter Pada 2D Endless Runner Game Menggunakan Genetic Algorithm
+816,Rancang Bangun CCTV Berbasis Wireless Sensor Network Dengan Sistem Deteksi Pergerakan Untuk Keamanan Rumah
+817,Deteksi Pergerakan Mata dan Kedipan Untuk Memilih Menu Display Menggunakan Probabilitas Berdasarkan Facial Landmark
+818,Analisis Perbandingan Kinerja Reactive Routing Protocol dan Proactive Routing Protocol Pada MANET Berdasarkan Mobility Model
+819,Prediksi Persentase Penyelesaian Permohonan Hak Milik Menggunakan Metode Extreme Learning Machine (ELM)
+820,Implementasi Algoritme Acorn Untuk Pengamanan Data Pada WSN
+821,Pengembangan Aplikasi Perangkat Bergerak Rekomendasi Tempat Latihan Beladiri di Malang dengan GDSS dan LBS Berbasis Android
+822,Analisis Kinerja Protokol Routing OLSR Berdasarkan Mobilitas Gauss-Markov dan Random Walk Dalam MANET
+823,Implementasi Sistem Rekomendasi Tempat Pembelian Oleh-Oleh Khas Malang Berbasis Perangkat Bergerak
+824,Implementasi Protokol DSDV pada Mobile Ad-Hoc Network Menggunakan Perangkat Berbasis NRF24L01
+825,Prediksi Penjualan Hijab Menggunakan Metode Extreme Learning Machine (ELM) (Studi Kasus: Vie Hijab Store)
+826,Implementasi Low Power Mode Pada Sistem Pemberi Pakan dan Minum Pada Ternak Ayam Potong Berdasarkan Waktu Berbasis Arduino Mega 2560
+827,Pengembangan Sistem Point of Sale Berbasis Web Pada Bengkel Sepeda Motor (Studi Kasus: Mr. Montir PCI Cilegon)
+828,Pengembangan Aplikasi Penentu Kadar Larutan Hidrokuinon Berbasis Android (Studi Kasus: Laboratorium Kimia Analitik Fakultas MIPA UB)
+829,"Desain Institusional Lembaga Pemilihan Kepala Desa (Studi Kasus: Pilkades Serentak Desa Jambearjo, Kec. Tajinan, Kab. Malang 2019)"
+830,Pengembangan Sistem Pengelolaan Perizinan Ruang Laut dan Pesisir Berbasis WebGIS dengan Penerapan OpenLayers (Studi Kasus: Dinas Kelautan dan Perikanan Provinsi Jawa Timur)
+831,Analisis Sentimen Pada Ulasan Pengguna MRT Jakarta Menggunakan Metode Neighbor-Weighted K-Nearest Neighbor dengan Seleksi Fitur Information Gain
+832,Pengembangan Sistem E-Pembelajaran Siswa Berbasis Web (Studi Kasus: SMAN 1 Bululawang)
+833,Prediksi Jumlah Hablur Gula Menggunakan Metode Backpropagation (Studi Kasus: Pabrik Gula Pesantren Baru)
+834,"Sistem Pendukung Keputusan Rekomendasi Siswa Kelas Unggulan Menggunakan Metode Simple Additive Weighting (SAW) dan Weighted Product (WP) (Studi Kasus: SMA Negeri 1 Taman, Sidoarjo)"
+835,Pengembangan Aplikasi Penyesuai Playlist Musik dengan Konsep Geofencing Menggunakan Spotify API Berbasis Android
+836,"Pengenalan Citra Jajanan Pasar dengan Memanfaatkan Momen Warna RGB, HSV, dan CIE LAB serta Ciri Tekstur Local Binary Pattern"
+837,Penerapan Particle Swarm Optimization pada Algoritme K-Means untuk Pengelompokan Proses Berpikir Siswa Dalam Belajar
+838,Analisis Sentimen Penggunaan Tol Trans Jawa Periode Mudik Lebaran 2019 dengan Metode K-Nearest Neighbor dan Seleksi Fitur Information Gain
+839,Analisis Performansi Protokol Routing IS-IS dan Protokol Routing EIGRP pada Jaringan Topologi Mesh
+840,Implementasi Mekanisme End-To-End Security Menggunakan Algoritma AES dan HMAC pada Pengiriman Data Sensor ECG Berbasis LoRa
+841,Pengembangan Sistem Travel Order Perjalanan Dinas Berbasis Android (Studi Kasus: Kantor Pusat BPJS Ketenagakerjaan)
+842,Pembangunan Kakas Bantu Pencarian Lokasi Fitur Dalam Source Code Menggunakan Metode Latent Semantic Indexing
+843,Perbaikan User Experience Aplikasi â€œTeman Tani Pintarâ€ Menggunakan Pendekatan Human-Centered Design (Studi Kasus BBPP Ketindan)
+844,Pengembangan Sistem Pembelajaran HTML dan CSS dengan Konsep Gamification Berbasis Web
+845,Pengembangan Sistem Tender Online dalam Pengadaan Barang Berbasis Web (Studi Kasus: RS. Pelni Jakarta)
+846,"Analisis Kinerja Routing Protokol OSPF, IS-IS, dan EIGRP pada Jaringan IPv6"
+847,Pengembangan Sistem Forum dalam Aplikasi Komunitas Bonsai Indonesia Berbasis Web
+848,Optimasi Posisi Relay Node pada Wireless Sensor Network Menggunakan Algoritma Genetika
+849,Implementasi Algoritme Fuzzy Tsukamoto untuk Penilaian Kinerja Pegawai PT. Bank Tabungan Negara (Persero) Divisi CCRD
+850,Implementasi Monitoring Kualitas Udara Taman di Kota Malang Menggunakan Low Power Mode pada Android Berbasis Arduino Uno
+851,Pengembangan Sistem Monitoring Tingkat Stres Berbasis Website
+852,Deteksi Objek Penghalang Secara Real Time Berbasis Aplikasi Mobile Menggunakan GLCM dan K-Nearest Neighbor untuk Penyandang Tunanetra
+853,Klasifikasi Gangguan Jiwa Skizofrenia Menggunakan Algoritme Decision Tree C5.0
+854,Optimasi Feeder Vehicle Routing Problem pada Distribusi Pengiriman Barang Menggunakan Multiple Travelling Salesman Problem dan Algoritme Genetika
+855,Analisis Sentimen Review Produk Smartphone pada Dokumen Twitter Berbahasa Indonesia Menggunakan K-Nearest Neighbor dan Pembobotan Jumlah Likes
+856,Pengembangan Sistem Manajemen Guru Les Privat
+857,Perbandingan Metode Exponential Smoothing untuk Peramalan Penjualan Produk Olahan Daging Ayam Kampung (Studi Kasus: Ayam Goreng Mama Arka)
+858,Pengembangan Aplikasi Barberman Rate Berbasis Web (Studi Kasus: Prosperous Barbershop)
+859,Pembangunan Sistem Informasi Manajemen Peserta Praktik Kerja Lapangan Berbasis Web dengan Framework Laravel Menggunakan Metode RAD (Studi Kasus PT. Indonesia Power UP Suralaya)
+860,Pengembangan Aplikasi Food Sharing Berbasis Android
+861,Optimasi Penjadwalan Kuliah Pendidikan Agama Islam Menggunakan Hybrid Discrete Particle Swarm Optimization (Studi Kasus: STAI Ma'had Aly Al-Hikam Malang)
+862,Implementasi Wireless Sensor Network pada Sistem Keamanan Rumah Menggunakan Sensor PIR dan Fingerprint
+863,Implementasi Protokol Anchor-Based Street and Traffic Aware Routing (A-Star) Menggunakan Intersection Node pada Vehicular Ad-Hoc Network (VANET)
+864,Pengembangan Sistem Marketplace Bonsai Indonesia Berbasis Web
+865,Perbandingan Kinerja Teknologi Streaming HTTP Pseudostreaming dan DASH pada Jaringan Area Kampus Gedung D dan E FILKOM UB
+866,Analisis Sentimen Kebijakan Pemindahan Ibu Kota Republik Indonesia Menggunakan Term-Based Random Sampling dan Klasifikasi NaÃ¯ve Bayes
+867,Implementasi Enkripsi Payload Menggunakan Algoritme Grain 128-bit Berbasis IoT Middleware
+868,Analisis Sentimen Pemindahan Ibu Kota Indonesia dengan Pembobotan Term BM25 dan Klasifikasi Neighbor Weighted K-Nearest Neighbor
+869,Pengembangan Aplikasi Rekomendasi Musik Berdasarkan Detak Jantung pada Platform Android
+870,Pengembangan Aplikasi Monitoring Tumbuh Kembang Bayi Usia 0â€“24 Bulan Berbasis Web
+871,Prediksi Permintaan Keripik Buah Menggunakan Jaringan Syaraf Tiruan Backpropagation (Studi Kasus: CV. Arjuna 999)
+872,Sistem Pendeteksi Kesegaran Ikan Bandeng Berdasarkan Bau dan Warna Daging Berbasis Sensor MQ135 dan TCS3200 dengan Metode NaÃ¯ve Bayes
+873,Analisis Sentimen terhadap Rating dan Ulasan Film Menggunakan Klasifikasi NaÃ¯ve Bayes dengan Fitur Lexicon-Based
+874,Pengembangan Web Portal Landing Page E-Commerce dengan Pola Single Page Application
+875,Analisis Perbandingan Kinerja Protokol Routing RIP dan IS-IS pada IPv4 dan IPv6
+876,Pengembangan Malang Virtual Tourism Menggunakan React 360
+877,Implementasi Metode Fuzzy AHPâ€“COPRAS untuk Rekomendasi Penentuan Kelompok Tani Terbaik (Studi Kasus: Dinas Pertanian Kabupaten Bangkalan)
+878,Ekstraksi Ciri untuk Klasifikasi Jenis Kelamin Berbasis Citra Wajah Menggunakan Metode Compass Local Binary Patterns
+879,Pengembangan Sistem Informasi Manajemen Bimbingan Belajar (Studi Kasus: Naoyuki Academic Center)
+880,Klasifikasi Dokumen Pengaduan Sambat Online Menggunakan Multinomial NaÃ¯ve Bayes dan N-Gram
+881,Sistem Klasifikasi Bakso yang Mengandung Boraks dengan Sensor Warna Menggunakan Metode K-Nearest Neighbor Berbasis Arduino
+882,Pengembangan Sistem Manajemen Sumber Daya Manusia Perusahaan Retail (Studi Kasus: PT. Ramayana Lestari Sentosa Tbk Malang)
+883,Pembentukan Daftar Stopword Menggunakan Zipf Law dan Pembobotan Augmented TFâ€“Probability IDF pada Klasifikasi Dokumen Ulasan Produk
+884,Pembangunan Aplikasi Mobile Identifikasi Parkir Non Resmi Berdasarkan Konsep Crowdsourcing Menggunakan Geotagging
+885,Pengembangan Sistem Informasi Rekam Medis Hewan dan Rekapitulasi Transaksi Berbasis Web (Studi Kasus: Klinik Hewan House Of Pet Malang)
+886,Pengembangan Aplikasi Penyedia Buku Online Berbasis Android Menggunakan Metode Prototyping (Studi Kasus: Universitas Brawijaya)
+887,Pencarian Resep Kue Tradisional Berdasarkan Jumlah Likes dan Retweet Menggunakan Metode Generalized Vector Space Model
+888,Penerapan Multiplayer pada Gim Tower Defense Menggunakan Photon Unity
+889,Analisis Sentimen Ulasan Aplikasi Mobile Menggunakan Algoritma Gabungan NaÃ¯ve Bayes dan C4.5 Berbasis Normalisasi Kata Levenshtein Distance
+890,Sistem Klasifikasi Tahu Putih Murni dan Tahu Putih Mengandung Formalin Menggunakan Metode K-Nearest Neighbor
+891,"Analisis Perbandingan Kinerja Protokol AOMDV, DSR, dan AODV sebagai Protokol Routing pada MANET"
+892,Pengenalan Karakter Kode Peti Kemas dengan Memanfaatkan Haar Wavelet sebagai Metode Ekstraksi Ciri
+893,Sistem Rekomendasi Kelompok Tempat Pembelian Kerajinan Tangan Khas Malang Berbasis Android dengan TOPSISâ€“BORDA
+894,Pengembangan Sistem Pengelolaan Penerimaan Siswa (Studi Kasus: SMA Brawijaya Smart School)
+895,Implementasi Algoritme Fuzzy C-Means dengan Particle Swarm Optimization (FCMPSO) untuk Pengelompokan Proses Berpikir Siswa dalam Proses Belajar
+896,Implementasi Web Server Dinamis Berbasis Operating System-Level Virtualization Menggunakan Docker Stack
+897,Pengembangan Aplikasi Android Rekomendasi Tempat Pembelian Kuliner Korea dengan GDSS dan LBS (Studi Kasus: Kota Malang)
+898,Klasifikasi Berita Olahraga Berbahasa Indonesia Menggunakan Metode BM25 dan K-Nearest Neighbor
+899,Pengembangan Sistem Rekam Medis Rumah Sakit Dengan Multi User REST Server Berbasis Permissioned Blockchain Menggunakan Framework Hyperledger
+900,Pengembangan Aplikasi Monitoring Kartu Menuju Sehat (KMS) Terintegrasi Berbasis Mobile
+901,Rancang Bangun Sistem Monitoring Cuaca Low Power Berbasis Mikrokontroler
+902,Pengembangan Aplikasi Monitoring Perkembangan Siswa YPAC Malang Berbasis Web
+903,Kinerja Protokol Greedy Perimeter Stateless Routing (GPSR) Menggunakan Roadside Unit (RSU) pada Vehicle Ad-Hoc Network (VANET) di Area Kota Malang
+904,Klasifikasi Jenis Kelamin Berdasarkan Suara Menggunakan Metode Learning Vector Quantization (LVQ)
+905,Underwater Image Color Enhancement Menggunakan Metode CLAHE dan Gamma Correction
+906,Penerapan Metode Fuzzy K-Nearest Neighbor pada Penyakit Menular Seksual Pria
+907,Implementasi Sistem Deteksi dan Mitigasi Serangan DDoS Menggunakan SVM Classifier pada Arsitektur Software-Defined Network (SDN)
